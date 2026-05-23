@@ -1,0 +1,630 @@
+{#<html lang="en">#}
+{#  <head>#}
+{#  	<title>Login 10</title>#}
+{#    <meta charset="utf-8">#}
+{#    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">#}
+{##}
+{#	<link href="https://fonts.googleapis.com/css?family=Lato:300,400,700&display=swap" rel="stylesheet">#}
+{##}
+{#	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">#}
+{##}
+{#	<link rel="stylesheet" href="/static/login/css/style.css">#}
+{##}
+{#	</head>#}
+{#	<body class="img js-fullheight" style="background-image: url(/static/login/images/bld.jpg);">#}
+{#	<section class="ftco-section">#}
+{#		<div class="container">#}
+{#			<div class="row justify-content-center">#}
+{#				<div class="col-md-6 text-center mb-5">#}
+{#					<h2 class="heading-section">Login</h2>#}
+{#				</div>#}
+{#			</div>#}
+{#			<div class="row justify-content-center">#}
+{#				<div class="col-md-6 col-lg-4">#}
+{#					<div class="login-wrap p-0">#}
+{#		      	<h3 class="mb-4 text-center">Have an account?</h3>#}
+{#		      	<form action="/myapp/login_post/" method="post" class="signin-form">#}
+{#		      		<div class="form-group">#}
+{#		      			<input type="text" name="textfield" class="form-control" placeholder="Username" required>#}
+{#		      		</div>#}
+{#	            <div class="form-group">#}
+{#	              <input id="password-field" name="textfield1" type="password" class="form-control" placeholder="Password" required>#}
+{#	              <span toggle="#password-field" class="fa fa-fw fa-eye field-icon toggle-password"></span>#}
+{#	            </div>#}
+{#	            <div class="form-group">#}
+{#	            	<button type="submit" class="form-control btn submit px-3" style=" background: linear-gradient(135deg, #bc060a 0%, #bc060a 100%);">Sign In</button>#}
+{#	            </div>#}
+{#	            <div class="form-group d-md-flex">#}
+{#	            	<div class="w-50">#}
+{#		            	<label class="checkbox-wrap checkbox-primary">Remember Me#}
+{#									  <input type="checkbox" checked>#}
+{#									  <span class="checkmark"></span>#}
+{#									</label>#}
+{#								</div>#}
+{#								<div class="w-50 text-md-right">#}
+{#									<a href="/myapp/Register/" style="color: #fff">SignUp Hospital</a>#}
+{#								</div>#}
+{#	            </div>#}
+{#	          </form>#}
+{#	          <p class="w-100 text-center">&mdash; Or Sign In With &mdash;</p>#}
+{#	         <center> <div>#}
+{#	          	<a href="/myapp/Register/"  style="color:#bc060a"> hospital registration</a>#}
+{#	          	<a href="#" class="px-2 py-2 ml-md-1 rounded"><span class="ion-logo-twitter mr-2"></span> Twitter</a>#}
+{#	          </div>#}
+{#		      </div>#}
+{#                 </center>#}
+{#				</div>#}
+{#			</div>#}
+{#		</div>#}
+{#	</section>#}
+{##}
+{#	<script src="../static/login/js/jquery.min.js"></script>#}
+{#  <script src="../static/login/js/popper.js"></script>#}
+{#  <script src="../static/login/js/bootstrap.min.js"></script>#}
+{#  <script src="../static/login/js/main.js"></script>#}
+{##}
+{#	</body>#}
+{#</html>#}
+{##}
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Bank Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --blood-red: #C41E3A;
+            --deep-red: #8B0000;
+            --light-red: #FF6B6B;
+            --cream: #FFF8F0;
+            --dark: #1a1a1a;
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+        }
+
+        body {
+            font-family: 'Instrument Sans', sans-serif;
+            min-height: 100vh;
+{#            background: linear-gradient(135deg, var(--deep-red) 0%, var(--blood-red) 50%, #DC143C 100%);#}
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Animated Background Elements */
+        .bg-animation {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .blood-drop {
+            position: absolute;
+            width: 40px;
+            height: 50px;
+            background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.4), var(--light-red));
+            border-radius: 50% 50% 50% 0;
+            transform: rotate(45deg);
+            opacity: 0.15;
+            animation: float 20s infinite ease-in-out;
+        }
+
+        .blood-drop:nth-child(1) { left: 10%; top: 20%; animation-delay: 0s; animation-duration: 15s; }
+        .blood-drop:nth-child(2) { left: 70%; top: 60%; animation-delay: 3s; animation-duration: 18s; }
+        .blood-drop:nth-child(3) { left: 30%; top: 80%; animation-delay: 6s; animation-duration: 22s; }
+        .blood-drop:nth-child(4) { left: 85%; top: 15%; animation-delay: 9s; animation-duration: 20s; }
+        .blood-drop:nth-child(5) { left: 50%; top: 40%; animation-delay: 12s; animation-duration: 16s; }
+
+        @keyframes float {
+            0%, 100% {
+                transform: rotate(45deg) translateY(0) scale(1);
+                opacity: 0.15;
+            }
+            50% {
+                transform: rotate(45deg) translateY(-30px) scale(1.1);
+                opacity: 0.25;
+            }
+        }
+
+        /* Pulse Animation */
+{#        .pulse-circle {#}
+{#            position: absolute;#}
+{#            border: 2px solid rgba(255, 255, 255, 0.2);#}
+{#            border-radius: 50%;#}
+{#            animation: pulse 3s infinite;#}
+{#        }#}
+
+        .pulse-circle:nth-child(6) { left: 15%; top: 50%; width: 200px; height: 200px; animation-delay: 0s; }
+        .pulse-circle:nth-child(7) { right: 20%; top: 70%; width: 150px; height: 150px; animation-delay: 1s; }
+        .pulse-circle:nth-child(8) { left: 60%; top: 10%; width: 180px; height: 180px; animation-delay: 2s; }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 0.1;
+            }
+            50% {
+                transform: scale(1.2);
+                opacity: 0.3;
+            }
+        }
+
+        /* Main Container */
+        .container {
+            position: relative;
+            z-index: 1;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .login-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            padding: 3rem;
+            width: 100%;
+            max-width: 900px;
+            box-shadow:
+                0 20px 60px rgba(0, 0, 0, 0.3),
+                0 0 100px rgba(196, 30, 58, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            animation: slideIn 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .login-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--deep-red), var(--blood-red), var(--light-red));
+{#            animation: shimmer 3s infinite;#}
+        }
+
+        @keyframes shimmer {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            animation: fadeInDown 1s 0.2s both;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--blood-red), var(--deep-red));
+            border-radius: 50%;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            box-shadow: 0 10px 30px rgba(196, 30, 58, 0.3);
+            animation: heartbeat 2s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            14% { transform: scale(1.1); }
+            28% { transform: scale(1); }
+            42% { transform: scale(1.1); }
+            56% { transform: scale(1); }
+        }
+
+        h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--deep-red), var(--blood-red));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
+        /* Form */
+        form {
+            animation: fadeIn 1s 0.4s both;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 0.9rem;
+            letter-spacing: 0.02em;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 1rem 1.25rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 16px;
+            font-size: 1rem;
+            font-family: 'Instrument Sans', sans-serif;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: white;
+            color: var(--dark);
+        }
+
+        input[type="text"]:focus,
+        input[type="password"]:focus {
+            outline: none;
+            border-color: var(--blood-red);
+            box-shadow: 0 0 0 4px rgba(196, 30, 58, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .toggle-password {
+            position: absolute;
+            right: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: #999;
+            font-size: 1.2rem;
+            transition: color 0.3s;
+            user-select: none;
+        }
+
+        .toggle-password:hover {
+            color: var(--blood-red);
+        }
+
+        /* Remember Me & Forgot Password */
+        .form-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .checkbox-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            accent-color: var(--blood-red);
+        }
+
+        .checkbox-label {
+            color: #666;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+
+        .forgot-link {
+            color: var(--blood-red);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+        }
+
+        .forgot-link:hover {
+            color: var(--deep-red);
+            text-decoration: underline;
+        }
+
+        /* Submit Button */
+        .submit-btn {
+            width: 100%;
+            padding: 1.1rem;
+            background: linear-gradient(135deg, var(--blood-red), var(--deep-red));
+            color: white;
+            border: none;
+            border-radius: 16px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            font-family: 'Syne', sans-serif;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 8px 24px rgba(196, 30, 58, 0.3);
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 32px rgba(196, 30, 58, 0.4);
+        }
+
+        .submit-btn:active {
+            transform: translateY(-1px);
+        }
+
+        /* Divider */
+        .divider {
+            text-align: center;
+            margin: 2rem 0;
+            position: relative;
+            color: #999;
+            font-size: 0.9rem;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            width: 40%;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #e0e0e0, transparent);
+        }
+
+        .divider::before { left: 0; }
+        .divider::after { right: 0; }
+
+        /* Social Links */
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .social-btn {
+            flex: 1;
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 16px;
+            background: white;
+            color: #666;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .social-btn:hover {
+            border-color: var(--blood-red);
+            color: var(--blood-red);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(196, 30, 58, 0.1);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e0e0e0;
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .footer a {
+            color: var(--blood-red);
+            text-decoration: none;
+            font-weight: 700;
+            transition: color 0.3s;
+        }
+
+        .footer a:hover {
+            color: var(--deep-red);
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .login-card {
+                padding: 2rem 1.5rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .social-links {
+                flex-direction: column;
+            }
+        }
+
+        /* Icon Styles */
+        .icon {
+            display: inline-block;
+            width: 1.2em;
+            height: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="blood-drop"></div>
+        <div class="blood-drop"></div>
+        <div class="blood-drop"></div>
+        <div class="blood-drop"></div>
+        <div class="blood-drop"></div>
+        <div class="pulse-circle"></div>
+        <div class="pulse-circle"></div>
+        <div class="pulse-circle"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <div class="login-card">
+            <div class="header">
+                <div class="logo">🩸</div>
+                <h1>Welcome Back</h1>
+                <p class="subtitle">Login to save lives today</p>
+            </div>
+
+            <form action="/myapp/login_post/" method="post">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <div class="input-wrapper">
+                        <input
+                            type="text"
+                            id="username"
+                            name="textfield"
+                            placeholder="Enter your username"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <input
+                            type="password"
+                            id="password"
+                            name="textfield1"
+                            placeholder="Enter your password"
+                            required
+                        >
+                        <span class="toggle-password" onclick="togglePassword()">
+                            <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path id="eye-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="checkbox-wrapper">
+                        <input type="checkbox" id="remember" checked>
+                        <label for="remember" class="checkbox-label">Remember me</label>
+                    </div>
+                    <a href="#" class="forgot-link">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="submit-btn">Sign In</button>
+            </form>
+
+{#            <div class="divider">Or continue with</div>#}
+            <div class="divider">registration</div>
+
+            <div class="social-links">
+                <a href="/myapp/Register/" class="social-btn">
+                    <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/>
+                    </svg>
+                    Hospital
+                </a>
+{#                <a href="#" class="social-btn">#}
+{#                    <svg class="icon" fill="currentColor" viewBox="0 0 24 24">#}
+{#                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>#}
+{#                    </svg>#}
+{#                    Donor#}
+{#                </a>#}
+            </div>
+
+            <div class="footer">
+                Don't have an account? <a href="/myapp/Register/">Register Hospital</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function togglePassword() {
+            const passwordField = document.getElementById('password');
+            const eyeIcon = document.getElementById('eye-icon');
+
+            if (passwordField.type === 'password') {
+                passwordField.type = 'text';
+                eyeIcon.setAttribute('d', 'M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21');
+            } else {
+                passwordField.type = 'password';
+                eyeIcon.setAttribute('d', 'M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z');
+            }
+        }
+
+        // Add subtle animation on input focus
+        const inputs = document.querySelectorAll('input[type="text"], input[type="password"]');
+        inputs.forEach(input => {
+            input.addEventListener('focus', function() {
+                this.parentElement.style.transform = 'scale(1.01)';
+            });
+            input.addEventListener('blur', function() {
+                this.parentElement.style.transform = 'scale(1)';
+            });
+        });
+
+        // Prevent form submission on demo (remove in production)
+        document.querySelector('form').addEventListener('submit', function(e) {
+            // Remove the line below in production
+            // e.preventDefault();
+        });
+    </script>
+</body>
+</html>

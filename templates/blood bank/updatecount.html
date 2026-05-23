@@ -1,0 +1,181 @@
+{##}
+{##}
+{#{% extends 'blood bank/blood_bank_home.html' %}#}
+{#{% block body %}#}
+{##}
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{#    <meta charset="UTF-8">#}
+{#    <title>Stock Availability</title>#}
+{##}
+{#    <!-- Bootstrap CSS -->#}
+{#    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">#}
+{##}
+{#    <style>#}
+{#        body {#}
+{#            background-color: #f8f9fa;#}
+{#        }#}
+{##}
+{#        .stock-container {#}
+{#            margin-top: 70px;#}
+{#            max-width: 500px;#}
+{#        }#}
+{##}
+{#        .card {#}
+{#            border-radius: 15px;#}
+{#            box-shadow: 0 4px 12px rgba(0,0,0,0.1);#}
+{#        }#}
+{##}
+{#        .card-header {#}
+{#            background-color: #b30000;#}
+{#            color: white;#}
+{#            font-size: 22px;#}
+{#            font-weight: bold;#}
+{#            text-align: center;#}
+{#            border-radius: 15px 15px 0 0;#}
+{#        }#}
+{##}
+{#        .btn-submit {#}
+{#            background-color: #dc3545;#}
+{#            color: white;#}
+{#            width: 100%;#}
+{#        }#}
+{##}
+{#        .btn-submit:hover {#}
+{#            background-color: #bb2d3b;#}
+{#        }#}
+{#    </style>#}
+{#</head>#}
+{##}
+{#<body>#}
+{##}
+{#<div class="container stock-container" id="about">#}
+{#    <div class="card">#}
+{#        <div class="card-header">#}
+{#            Update Blood Stock#}
+{#        </div>#}
+{##}
+{#        <div class="card-body">#}
+{##}
+{#            <!-- Display messages -->#}
+{#            {% if messages %}#}
+{#                {% for message in messages %}#}
+{#                    <div class="alert#}
+{#                        {% if message.tags == 'success' %}alert-success#}
+{#                        {% elif message.tags == 'warning' %}alert-warning#}
+{#                        {% else %}alert-info{% endif %}">#}
+{#                        {{ message }}#}
+{#                    </div>#}
+{#                {% endfor %}#}
+{#            {% endif %}#}
+{##}
+{#            <form action="/myapp/stock_update_post/" method="post">#}
+{#                {% csrf_token %}#}
+{##}
+{#                <div class="mb-3">#}
+{#                <label for="blood_group" class="form-label">Select Blood Group:</label>#}
+{#                <select name="blood_group" id="blood_group" class="form-select" required>#}
+{#                    <option value="">-- Select Blood Group --</option>#}
+{#                    <option value="A+">A+</option>#}
+{#                    <option value="A-">A-</option>#}
+{#                    <option value="B+">B+</option>#}
+{#                    <option value="B-">B-</option>#}
+{#                    <option value="O+">O+</option>#}
+{#                    <option value="O-">O-</option>#}
+{#                    <option value="AB+">AB+</option>#}
+{#                    <option value="AB-">AB-</option>#}
+{#                </select>#}
+{#            </div>#}
+{##}
+{#                <div class="mb-3">#}
+{#                    <label class="form-label">Available Units</label>#}
+{#                    <input type="number" name="number" class="form-control" placeholder="Enter count" required>#}
+{#                </div>#}
+{##}
+{#                <button type="submit" class="btn btn-submit">#}
+{#                    Update Stock#}
+{#                </button>#}
+{#            </form>#}
+{##}
+{#        </div>#}
+{#    </div>#}
+{#</div>#}
+{##}
+{#</body>#}
+{#</html>#}
+{##}
+{#{% endblock %}#}
+
+
+
+{% extends 'blood bank/blood_bank_home.html' %}
+{% block body %}
+
+<div class="container py-10">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+
+            <div class="card shadow-sm border-0">
+
+                <!-- Card Header -->
+                <div class="card-header text-white text-center fw-bold" style="background-color: #1e8bb7;">
+                    Edit Blood Stock
+                </div>
+
+                <!-- Card Body -->
+                <div class="card-body">
+
+                    <!-- Messages -->
+                    {% if messages %}
+                        {% for message in messages %}
+                            <div class="alert
+                                {% if message.tags == 'success' %}alert-success
+                                {% elif message.tags == 'warning' %}alert-warning
+                                {% else %}alert-info{% endif %}">
+                                {{ message }}
+                            </div>
+                        {% endfor %}
+                    {% endif %}
+
+                    <!-- Form -->
+                    <form action="/myapp/stock_update_post/" method="post">
+                        {% csrf_token %}
+
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">
+                                Blood Group
+                            </label>
+                            <input type="text"
+                                   name="blood"
+                                   class="form-control"
+
+                                   >
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">
+                                Available Units
+                            </label>
+                            <input type="number"
+                                   name="number"
+                                   class="form-control"
+                                   min="0"
+                                   required>
+                        </div>
+
+                        <button type="submit" class="btn w-100" style="background-color: #1e8bb7;
+">
+                            Update Stock
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+{% endblock %}

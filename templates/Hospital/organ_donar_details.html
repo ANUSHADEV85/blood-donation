@@ -1,0 +1,35 @@
+{% extends "Hospital/hospital_index.html" %}
+{% block body %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<table border="2" class="table table-hover">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Quantity</th>
+        <th>Blood group</th>
+        <th>Phone</th>
+        <th>Email</th>
+        <th>Organ type</th>
+        <th>action</th>
+    </tr>
+    {% for i in data %}
+    <tr>
+        <td>{{ i.name }}</td>
+        <td>{{ i.age }}</td>
+        <td>{{ i.quantity }}</td>
+        <td>{{ i.blood_group }}</td>
+        <td>{{ i.phone }}</td>
+        <td>{{ i.email }}</td>
+        <td>{{ i.organ_type }}</td>
+        <td><a href="/myapp/Request/">Request</a></td>
+    </tr>
+     {% endfor %}
+</table>
+</body>
+</html>
+{% endblock %}

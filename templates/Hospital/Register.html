@@ -1,0 +1,536 @@
+{##}
+{##}
+{##}
+{#<html>#}
+{#<head>#}
+{#    <title>Register</title>#}
+{#    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>#}
+{#    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>#}
+{#    <style>#}
+{#        #map { height: 400px; width: 100%; margin-bottom: 20px; }#}
+{#        .form-container { max-width: 600px; margin: 0 auto; }#}
+{#        .table td { padding: 10px; }#}
+{#        .form-control { width: 100%; padding: 5px; }#}
+{#    </style>#}
+{#</head>#}
+{#<body>#}
+{#    <center>#}
+{#        <h1>Register</h1>#}
+{#        <div class="form-container">#}
+{#            <form action="/myapp/Register_POST" method="post" enctype="multipart/form-data">#}
+{#                {% csrf_token %}#}
+{#                <table class="table">#}
+{#                    <tr>#}
+{#                        <td><label for="name">Name</label></td>#}
+{#                        <td><input class="form-control" type="text" name="Name" id="name" required></td>#}
+{#                    </tr>#}
+{##}
+{#                    <tr>#}
+{#                        <td><label for="email">Email</label></td>#}
+{#                        <td><input class="form-control" type="email" name="Email" id="email" required></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="phone">Phone</label></td>#}
+{#                        <td><input class="form-control" type="tel" name="Phone" id="phone"></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="place">Place</label></td>#}
+{#                        <td><input class="form-control" type="text" name="Place" id="place" required></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="post">Post</label></td>#}
+{#                        <td><input class="form-control" type="text" name="Post" id="post"></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td colspan="2">#}
+{#                            <label>Select Location on Map</label>#}
+{#                            <div id="map"></div>#}
+{#                        </td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="latitude">Latitude</label></td>#}
+{#                        <td><input class="form-control" type="text" name="Latitude" id="latitude" readonly></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="longitude">Longitude</label></td>#}
+{#                        <td><input class="form-control" type="text" name="Longitude" id="longitude" readonly></td>#}
+{#                    </tr>#}
+{##}
+{#                    <tr>#}
+{#                        <td><label for="username">Username</label></td>#}
+{#                        <td><input class="form-control" type="text" name="Username" id="username" required></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="password">Password</label></td>#}
+{#                        <td><input class="form-control" type="password" name="Password" id="password" required></td>#}
+{#                    </tr>#}
+{#                    <tr align="center">#}
+{#                        <td colspan="2"><input type="submit" value="ADD" class="btn btn-primary"></td>#}
+{#                    </tr>#}
+{#                </table>#}
+{#            </form>#}
+{#        </div>#}
+{#    </center>#}
+{#    <script>#}
+{#        // Initialize the map#}
+{#        var map = L.map('map').setView([51.505, -0.09], 13); // Default center (London)#}
+{##}
+{#        // Add OpenStreetMap tiles#}
+{#        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {#}
+{#            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'#}
+{#        }).addTo(map);#}
+{##}
+{#        // Variable to hold the marker#}
+{#        var marker;#}
+{##}
+{#        // Function to update latitude and longitude fields#}
+{#        function updateLatLng(lat, lng) {#}
+{#            document.getElementById('latitude').value = lat.toFixed(6);#}
+{#            document.getElementById('longitude').value = lng.toFixed(6);#}
+{#        }#}
+{##}
+{#        // Add click event to the map#}
+{#        map.on('click', function(e) {#}
+{#            var lat = e.latlng.lat;#}
+{#            var lng = e.latlng.lng;#}
+{##}
+{#            // Remove existing marker if present#}
+{#            if (marker) {#}
+{#                map.removeLayer(marker);#}
+{#            }#}
+{##}
+{#            // Add new marker at clicked location#}
+{#            marker = L.marker([lat, lng]).addTo(map);#}
+{##}
+{#            // Update latitude and longitude fields#}
+{#            updateLatLng(lat, lng);#}
+{#        });#}
+{##}
+{#        // Try to get user's location#}
+{#        if (navigator.geolocation) {#}
+{#            navigator.geolocation.getCurrentPosition(function(position) {#}
+{#                var lat = position.coords.latitude;#}
+{#                var lng = position.coords.longitude;#}
+{##}
+{#                // Center map on user's location#}
+{#                map.setView([lat, lng], 13);#}
+{##}
+{#                // Add marker at user's location#}
+{#                marker = L.marker([lat, lng]).addTo(map);#}
+{##}
+{#                // Update latitude and longitude fields#}
+{#                updateLatLng(lat, lng);#}
+{#            }, function() {#}
+{#                // If geolocation fails, keep default map center#}
+{#                console.log("Geolocation not available");#}
+{#            });#}
+{#        }#}
+{#    </script>#}
+{#</body>#}
+{##}
+{#</html>#}
+
+
+
+
+{##}
+{#<html>#}
+{#<head>#}
+{#    <title>Register</title>#}
+{#    <style>#}
+{#        .form-container { max-width: 600px; margin: 0 auto; }#}
+{#        .table td { padding: 10px; }#}
+{#        .form-control { width: 100%; padding: 5px; }#}
+{#    </style>#}
+{#</head>#}
+{#<body>#}
+{#    <center>#}
+{#        <h1>Register</h1>#}
+{#        <div class="form-container">#}
+{#            <form action="/myapp/Register_POST" method="post" enctype="multipart/form-data">#}
+{#                {% csrf_token %}#}
+{#                <table class="table">#}
+{#                    <tr>#}
+{#                        <td><label for="name">Name</label></td>#}
+{#                        <td><input class="form-control" type="text" name="Name" id="name" required></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="email">Email</label></td>#}
+{#                        <td><input class="form-control" type="email" name="Email" id="email" required></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="phone">Phone</label></td>#}
+{#                        <td><input class="form-control" type="tel" name="Phone" id="phone"></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="place">Place</label></td>#}
+{#                        <td><input class="form-control" type="text" name="Place" id="place" required></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="post">Post</label></td>#}
+{#                        <td><input class="form-control" type="text" name="Post" id="post"></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="latitude">Latitude</label></td>#}
+{#                        <td><input class="form-control" type="text" name="Latitude" id="latitude"></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="longitude">Longitude</label></td>#}
+{#                        <td><input class="form-control" type="text" name="Longitude" id="longitude"></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="username">Username</label></td>#}
+{#                        <td><input class="form-control" type="text" name="Username" id="username" required></td>#}
+{#                    </tr>#}
+{#                    <tr>#}
+{#                        <td><label for="password">Password</label></td>#}
+{#                        <td><input class="form-control" type="password" name="Password" id="password" required></td>#}
+{#                    </tr>#}
+{#                    <tr align="center">#}
+{#                        <td colspan="2"><input type="submit" value="ADD" class="btn btn-primary"></td>#}
+{#                    </tr>#}
+{#                </table>#}
+{#            </form>#}
+{#        </div>#}
+{#    </center>#}
+{#    <script>#}
+{#        // Function to update latitude and longitude fields#}
+{#        function updateLatLng(lat, lng) {#}
+{#            document.getElementById('latitude').value = lat ? lat.toFixed(6) : '';#}
+{#            document.getElementById('longitude').value = lng ? lng.toFixed(6) : '';#}
+{#        }#}
+{##}
+{#        // Function to fetch coordinates from place name using Nominatim API#}
+{#        function fetchCoordinates(place) {#}
+{#            if (!place) {#}
+{#                updateLatLng(null, null);#}
+{#                return;#}
+{#            }#}
+{##}
+{#            fetch(`https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(place)}`)#}
+{#                .then(response => response.json())#}
+{#                .then(data => {#}
+{#                    if (data && data.length > 0) {#}
+{#                        const { lat, lon } = data[0];#}
+{#                        updateLatLng(parseFloat(lat), parseFloat(lon));#}
+{#                    } else {#}
+{#                        updateLatLng(null, null);#}
+{#                        console.log("Place not found");#}
+{#                    }#}
+{#                })#}
+{#                .catch(error => {#}
+{#                    updateLatLng(null, null);#}
+{#                    console.log("Error fetching coordinates:", error);#}
+{#                });#}
+{#        }#}
+{##}
+{#        // Add event listener to place input on change (when input loses focus)#}
+{#        document.getElementById('place').addEventListener('change', function(e) {#}
+{#            fetchCoordinates(e.target.value);#}
+{#        });#}
+{##}
+{#        // Try to get user's location on page load#}
+{#        if (navigator.geolocation) {#}
+{#            navigator.geolocation.getCurrentPosition(function(position) {#}
+{#                updateLatLng(position.coords.latitude, position.coords.longitude);#}
+{#            }, function() {#}
+{#                console.log("Geolocation not available");#}
+{#            });#}
+{#        }#}
+{#    </script>#}
+{#</body>#}
+{#</html>#}
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+{#            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);#}
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 100%;
+            padding: 40px;
+            animation: slideUp 0.5s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 32px;
+            font-weight: 600;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #e1e8ed;
+            border-radius: 10px;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            background: #f8f9fa;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: #667eea;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .form-control:hover {
+            border-color: #667eea;
+        }
+
+        .location-icon {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #667eea;
+            font-size: 18px;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-submit:active {
+            transform: translateY(0);
+        }
+
+        .location-info {
+            background: #f0f7ff;
+            border-left: 4px solid #667eea;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 13px;
+            color: #555;
+        }
+
+        .required {
+            color: #e74c3c;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #999;
+        }
+
+        .form-control.with-icon {
+            padding-left: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Create Account</h1>
+        <p class="subtitle">Join us today and get started</p>
+
+        <form action="/myapp/Register_POST" method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+
+            <div class="form-group">
+                <label for="name">Full Name <span class="required">*</span></label>
+                <input class="form-control" type="text" name="Name" id="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="two-column">
+                <div class="form-group">
+                    <label for="email">Email <span class="required">*</span></label>
+                    <input class="form-control" type="email" name="Email" id="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input class="form-control" type="tel" name="Phone" id="phone" placeholder="+91 12345 67890">
+                </div>
+            </div>
+
+            <div class="location-info">
+                📍 Your location will be auto-detected. You can also enter a place name to get coordinates.
+            </div>
+
+            <div class="two-column">
+                <div class="form-group">
+                    <label for="place">Place <span class="required">*</span></label>
+                    <input class="form-control" type="text" name="Place" id="place" placeholder="City, State" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="post">Post</label>
+                    <input class="form-control" type="text" name="Post" id="post" placeholder="Postal code">
+                </div>
+            </div>
+
+            <div class="two-column">
+                <div class="form-group">
+                    <label for="latitude">Latitude</label>
+                    <input class="form-control" type="text" name="Latitude" id="latitude" placeholder="Auto-detected" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="longitude">Longitude</label>
+                    <input class="form-control" type="text" name="Longitude" id="longitude" placeholder="Auto-detected" readonly>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="username">Username <span class="required">*</span></label>
+                <input class="form-control" type="text" name="Username" id="username" placeholder="Choose a username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password <span class="required">*</span></label>
+                <input class="form-control" type="password" name="Password" id="password" placeholder="Create a strong password" required>
+            </div>
+
+            <button type="submit" class="btn-submit">Register</button>
+        </form>
+    </div>
+
+    <script>
+        // Function to update latitude and longitude fields
+        function updateLatLng(lat, lng) {
+            document.getElementById('latitude').value = lat ? lat.toFixed(6) : '';
+            document.getElementById('longitude').value = lng ? lng.toFixed(6) : '';
+        }
+
+        // Function to fetch coordinates from place name using Nominatim API
+        function fetchCoordinates(place) {
+            if (!place) {
+                updateLatLng(null, null);
+                return;
+            }
+
+            fetch(`https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(place)}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data && data.length > 0) {
+                        const { lat, lon } = data[0];
+                        updateLatLng(parseFloat(lat), parseFloat(lon));
+                    } else {
+                        updateLatLng(null, null);
+                        console.log("Place not found");
+                    }
+                })
+                .catch(error => {
+                    updateLatLng(null, null);
+                    console.log("Error fetching coordinates:", error);
+                });
+        }
+
+        // Add event listener to place input on change
+        document.getElementById('place').addEventListener('change', function(e) {
+            fetchCoordinates(e.target.value);
+        });
+
+        // Try to get user's location on page load
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(function(position) {
+                updateLatLng(position.coords.latitude, position.coords.longitude);
+            }, function() {
+                console.log("Geolocation not available");
+            });
+        }
+    </script>
+</body>
+</html>

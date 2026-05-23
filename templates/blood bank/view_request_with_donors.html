@@ -1,0 +1,116 @@
+{% extends "blood bank/blood_bank_home.html" %}
+{% block body %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Frequent Donors</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+        }
+
+        .container {
+            width: 90%;
+            margin: 40px auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #1E8BB7;
+            font-size: 2rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #1E8BB7;
+            color: #fff;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid #ddd;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        tbody tr:hover {
+            background-color: #e0f0ff;
+            transform: scale(1.01);
+        }
+
+        td {
+            color: #333;
+        }
+
+        .empty-state {
+            text-align: center;
+            margin-top: 50px;
+            color: #555;
+            font-size: 1.2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            th, td {
+                font-size: 0.9rem;
+                padding: 10px 8px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Frequent Donors</h2>
+
+        {% if frequent_donors %}
+        <table>
+            <thead>
+                <tr>
+{#                    <th>Donor ID</th>#}
+                    <th>Username</th>
+                    <th>Total Donations</th>
+                    <th>First Donation</th>
+                    <th>Last Donation</th>
+{#                    <th>Avg Days to Donate</th>#}
+                </tr>
+            </thead>
+            <tbody>
+                {% for donor in frequent_donors %}
+                <tr>
+{#                    <td>{{ donor.id }}</td>#}
+                    <td>{{ donor.username }}</td>
+                    <td>{{ donor.total_donations }}</td>
+                    <td>{{ donor.first_donation_date }}</td>
+                    <td>{{ donor.last_donation_date }}</td>
+{#                    <td>{{ donor.avg_days_to_donate }}</td>#}
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% else %}
+        <div class="empty-state">
+            <p>No frequent donors found.</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
+{% endblock %}

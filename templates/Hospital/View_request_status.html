@@ -1,0 +1,40 @@
+{% extends "Hospital/hospital_index.html" %}
+{% block body %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<table border="2" class="table table-hover">
+    <tr>
+        <td><select name="Blood group">Blood group</select></td>
+        <td><select name="Organ">Organ</select></td>
+        <td><button type="submit">Search</button></td>
+    </tr>
+    <tr>
+        <th>Name</th>
+        <th>Place</th>
+        <th>Gender</th>
+        <th>Age</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Status</th>
+        <th></th>
+    </tr>
+    {% for i in data %}
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td><a href="">Request</a></td>
+    </tr>
+     {% endfor %}
+</table>
+</body>
+</html>
+{% endblock %}

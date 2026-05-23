@@ -1,0 +1,1570 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="BookmarkManager">
+    <bookmark url="file://$USER_HOME$/PycharmProjects/smartalumini/myapp/views.py" description="}" line="1223" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7e0323b0-9aea-452e-98b6-00d715d3f45c" name="Default" comment="" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="TRACKING_ENABLED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CoverageDataManager">
+    <SUITE FILE_PATH="coverage/blood_donation$frequent_pattern.coverage" NAME="frequent_pattern Coverage Results" MODIFIED="1764051943050" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/myapp" />
+  </component>
+  <component name="DjangoConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)">
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="default_target" />
+  <component name="FileEditorManager">
+    <splitter split-orientation="horizontal" split-proportion="0.49231797">
+      <split-first>
+        <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
+          <file leaf-file-name="views.py" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/myapp/views.py">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="3003">
+                  <caret line="143" column="18" lean-forward="false" selection-start-line="110" selection-start-column="4" selection-end-line="110" selection-end-column="19" />
+                  <folding>
+                    <element signature="e#0#29#0" expanded="true" />
+                    <element signature="e#21523#22711#0" expanded="false" />
+                    <marker date="1770627169748" expanded="false" signature="15155:15290" ph="..." />
+                    <marker date="1770627169748" expanded="true" signature="29433:29598" ph="..." />
+                    <marker date="1770627169748" expanded="true" signature="51453:51875" ph="..." />
+                  </folding>
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="verify hospital.html" pinned="false" current-in-tab="true">
+            <entry file="file://$PROJECT_DIR$/templates/admin1/verify hospital.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="198">
+                  <caret line="535" column="25" lean-forward="true" selection-start-line="535" selection-start-column="25" selection-end-line="535" selection-end-column="25" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="view complaint.html" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/templates/admin1/view complaint.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="3003">
+                  <caret line="143" column="9" lean-forward="false" selection-start-line="143" selection-start-column="9" selection-end-line="143" selection-end-column="9" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="view feedback.html" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/templates/admin1/view feedback.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="100">
+                  <caret line="473" column="41" lean-forward="false" selection-start-line="473" selection-start-column="41" selection-end-line="473" selection-end-column="41" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="manage orgen.html" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/templates/admin1/manage orgen.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="273">
+                  <caret line="13" column="31" lean-forward="false" selection-start-line="13" selection-start-column="31" selection-end-line="13" selection-end-column="31" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="Register.html" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/templates/Hospital/Register.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="10941">
+                  <caret line="521" column="45" lean-forward="false" selection-start-line="244" selection-start-column="0" selection-end-line="535" selection-end-column="7" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="index.html" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/templates/index.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="12810">
+                  <caret line="610" column="0" lean-forward="false" selection-start-line="611" selection-start-column="22" selection-end-line="611" selection-end-column="31" />
+                  <folding>
+                    <marker date="1770781060111" expanded="false" signature="551:603" ph="..." />
+                    <marker date="1770781060111" expanded="false" signature="1717:1780" ph="..." />
+                    <marker date="1770781060111" expanded="false" signature="2216:2227" ph="..." />
+                    <marker date="1770781060111" expanded="false" signature="2359:2366" ph="—" />
+                    <marker date="1770781060111" expanded="false" signature="2383:2390" ph="—" />
+                  </folding>
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="blood-format.csv" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/ds/blood-format.csv">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="168">
+                  <caret line="8" column="7" lean-forward="false" selection-start-line="8" selection-start-column="7" selection-end-line="8" selection-end-column="7" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="settings.py" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/blood_donation/settings.py">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="2646">
+                  <caret line="127" column="32" lean-forward="false" selection-start-line="121" selection-start-column="0" selection-end-line="126" selection-end-column="0" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="urls.py" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/blood_donation/urls.py">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="315">
+                  <caret line="15" column="3" lean-forward="false" selection-start-line="15" selection-start-column="3" selection-end-line="15" selection-end-column="3" />
+                  <folding>
+                    <element signature="e#652#684#0" expanded="true" />
+                  </folding>
+                </state>
+              </provider>
+            </entry>
+          </file>
+        </leaf>
+      </split-first>
+      <split-second>
+        <leaf SIDE_TABS_SIZE_LIMIT_KEY="375">
+          <file leaf-file-name="views.py" pinned="false" current-in-tab="true">
+            <entry file="file://$PROJECT_DIR$/myapp/views.py">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="21">
+                  <caret line="34" column="59" lean-forward="false" selection-start-line="34" selection-start-column="53" selection-end-line="34" selection-end-column="59" />
+                  <folding>
+                    <element signature="e#0#29#0" expanded="true" />
+                    <element signature="e#21523#22711#0" expanded="false" />
+                    <marker date="1770627169748" expanded="false" signature="15155:15290" ph="..." />
+                    <marker date="1770627169748" expanded="true" signature="29433:29598" ph="..." />
+                    <marker date="1770627169748" expanded="true" signature="51453:51875" ph="..." />
+                  </folding>
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="view_request_with_donors.html" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/templates/blood bank/view_request_with_donors.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="1932">
+                  <caret line="92" column="17" lean-forward="false" selection-start-line="91" selection-start-column="0" selection-end-line="92" selection-end-column="0" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="viewdonernew.html" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/templates/Hospital/viewdonernew.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="756">
+                  <caret line="36" column="13" lean-forward="false" selection-start-line="36" selection-start-column="13" selection-end-line="36" selection-end-column="13" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="View_request_status.html" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/templates/Hospital/View_request_status.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="672">
+                  <caret line="32" column="17" lean-forward="false" selection-start-line="32" selection-start-column="17" selection-end-line="32" selection-end-column="17" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="View_organ_request_status.html" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/templates/Hospital/View_organ_request_status.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="1407">
+                  <caret line="67" column="15" lean-forward="false" selection-start-line="56" selection-start-column="0" selection-end-line="57" selection-end-column="0" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="hospital_index.html" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/templates/Hospital/hospital_index.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="3570">
+                  <caret line="170" column="20" lean-forward="false" selection-start-line="170" selection-start-column="20" selection-end-line="170" selection-end-column="20" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="models.py" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/myapp/models.py">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="1890">
+                  <caret line="94" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="134" selection-end-column="0" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="view bloodstock.html" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/templates/Hospital/view bloodstock.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="294">
+                  <caret line="14" column="5" lean-forward="false" selection-start-line="14" selection-start-column="5" selection-end-line="14" selection-end-column="5" />
+                  <folding />
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="urls.py" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/myapp/urls.py">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="105">
+                  <caret line="5" column="0" lean-forward="false" selection-start-line="5" selection-start-column="0" selection-end-line="5" selection-end-column="0" />
+                  <folding>
+                    <marker date="1770610912407" expanded="true" signature="3931:5549" ph="..." />
+                  </folding>
+                </state>
+              </provider>
+            </entry>
+          </file>
+          <file leaf-file-name="view request.html" pinned="false" current-in-tab="false">
+            <entry file="file://$PROJECT_DIR$/templates/blood bank/view request.html">
+              <provider selected="true" editor-type-id="text-editor">
+                <state relative-caret-position="6762">
+                  <caret line="322" column="0" lean-forward="false" selection-start-line="322" selection-start-column="0" selection-end-line="322" selection-end-column="0" />
+                  <folding>
+                    <marker date="1770618949263" expanded="true" signature="2732:2779" ph="{% extends &quot;blood bank/blood_bank_home.html&quot; ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="2780:2796" ph="{% block body ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="2798:2805" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="2806:2844" ph="    /* ---------- HEADER ---------- ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="2845:2866" ph="    .request-header... %}" />
+                    <marker date="1770618949263" expanded="true" signature="2867:2937" ph="        background: linear-gradient(135deg, ##e53e3e 0%, ##c53030 100%... %}" />
+                    <marker date="1770618949263" expanded="true" signature="2938:2959" ph="        color: whit... %}" />
+                    <marker date="1770618949263" expanded="true" signature="2960:2984" ph="        padding: 35px ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="2985:3013" ph="        border-radius: 15p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3014:3042" ph="        margin-bottom: 30p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3043:3100" ph="        box-shadow: 0 8px 24px rgba(232, 240, 217, 0.35... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3101:3128" ph="        text-align: cente... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3129:3134" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="3136:3178" ph="    /* ---------- STATS CARD ---------- ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3179:3196" ph="    .stats-card... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3197:3223" ph="        background: whit... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3224:3252" ph="        border-radius: 12p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3253:3275" ph="        padding: 20p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3276:3303" ph="        text-align: cente... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3304:3352" ph="        box-shadow: 0 4px 12px rgba(0,0,0,0.08... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3353:3387" ph="        transition: all 0.3s eas... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3388:3426" ph="        border: 2px solid transparen... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3427:3432" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="3434:3457" ph="    .stats-card:hover... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3458:3494" ph="        transform: translateY(-5px... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3495:3543" ph="        box-shadow: 0 8px 24px rgba(0,0,0,0.15... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3544:3574" ph="        border-color: ##e53e3... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3575:3580" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="3582:3610" ph="    .stats-card .stat-icon... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3611:3635" ph="        font-size: 32p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3636:3664" ph="        margin-bottom: 10p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3665:3688" ph="        color: ##e53e3... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3689:3694" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="3696:3725" ph="    .stats-card .stat-value... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3726:3750" ph="        font-size: 28p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3751:3776" ph="        font-weight: 70... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3777:3800" ph="        color: ##2d374... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3801:3806" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="3808:3837" ph="    .stats-card .stat-label... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3838:3862" ph="        font-size: 14p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3863:3886" ph="        color: ##71809... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3887:3921" ph="        text-transform: uppercas... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3922:3927" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="3929:3971" ph="    /* ---------- TABLE CARD ---------- ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3972:3991" ph="    .request-card... %}" />
+                    <marker date="1770618949263" expanded="true" signature="3992:4018" ph="        background: whit... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4019:4047" ph="        border-radius: 15p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4048:4095" ph="        box-shadow: 0 8px 24px rgba(0,0,0,0.1... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4096:4121" ph="        overflow: hidde... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4122:4127" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="4129:4147" ph="    .table thead... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4148:4218" ph="        background: linear-gradient(135deg, ##e53e3e 0%, ##c53030 100%... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4219:4240" ph="        color: whit... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4241:4246" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="4248:4269" ph="    .table thead th... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4270:4291" ph="        border: non... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4292:4314" ph="        padding: 18p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4315:4340" ph="        font-weight: 60... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4341:4346" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="4348:4369" ph="    .table tbody tr... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4370:4404" ph="        transition: all 0.3s eas... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4405:4410" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="4412:4439" ph="    .table tbody tr:hover... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4440:4474" ph="        background-color: ##fff5f... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4475:4506" ph="        transform: scale(1.01... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4507:4512" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="4514:4535" ph="    .table tbody td... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4536:4558" ph="        padding: 18p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4559:4590" ph="        vertical-align: middl... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4591:4596" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="4598:4641" ph="    /* ---------- USER AVATAR ---------- ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4642:4660" ph="    .user-avatar... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4661:4681" ph="        width: 40p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4682:4703" ph="        height: 40p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4704:4731" ph="        border-radius: 50... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4732:4802" ph="        background: linear-gradient(135deg, ##e53e3e 0%, ##c53030 100%... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4803:4824" ph="        color: whit... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4825:4854" ph="        display: inline-fle... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4855:4883" ph="        align-items: cente... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4884:4916" ph="        justify-content: cente... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4917:4942" ph="        font-weight: 70... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4943:4970" ph="        margin-right: 10p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="4971:4976" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="4978:5023" ph="    /* ---------- STATUS BADGES ---------- ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5024:5044" ph="    .badge-pending... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5045:5079" ph="        background-color: ##f6ad5... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5080:5103" ph="        color: ##1a202... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5104:5130" ph="        padding: 6px 14p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5131:5159" ph="        border-radius: 20p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5160:5185" ph="        font-weight: 60... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5186:5191" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="5193:5214" ph="    .badge-accepted... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5215:5249" ph="        background-color: ##38a16... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5250:5271" ph="        color: whit... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5272:5298" ph="        padding: 6px 14p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5299:5327" ph="        border-radius: 20p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5328:5353" ph="        font-weight: 60... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5354:5359" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="5361:5382" ph="    .badge-rejected... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5383:5417" ph="        background-color: ##e53e3... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5418:5439" ph="        color: whit... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5440:5466" ph="        padding: 6px 14p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5467:5495" ph="        border-radius: 20p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5496:5521" ph="        font-weight: 60... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5522:5527" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="5529:5575" ph="    /* ---------- ACTION BUTTONS ---------- ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5576:5593" ph="    .action-btn... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5594:5620" ph="        padding: 8px 16p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5621:5649" ph="        border-radius: 20p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5650:5675" ph="        font-weight: 60... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5676:5706" ph="        text-decoration: non... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5707:5727" ph="        margin: 2p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5728:5758" ph="        display: inline-bloc... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5759:5784" ph="        transition: 0.3... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5785:5790" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="5792:5809" ph="    .btn-accept... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5810:5880" ph="        background: linear-gradient(135deg, ##48bb78 0%, ##38a169 100%... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5881:5902" ph="        color: whit... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5903:5908" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="5910:5927" ph="    .btn-reject... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5928:5998" ph="        background: linear-gradient(135deg, ##f56565 0%, ##e53e3e 100%... %}" />
+                    <marker date="1770618949263" expanded="true" signature="5999:6020" ph="        color: whit... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6021:6026" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="6028:6050" ph="    .btn-accept:hove... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6051:6074" ph="    .btn-reject:hover... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6075:6096" ph="        opacity: 0.... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6097:6118" ph="        color: whit... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6119:6124" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="6126:6169" ph="    /* ---------- EMPTY STATE ---------- ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6170:6188" ph="    .empty-state... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6189:6216" ph="        text-align: cente... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6217:6239" ph="        padding: 60p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6240:6245" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="6247:6267" ph="    .empty-state i... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6268:6292" ph="        font-size: 80p... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6293:6316" ph="        color: ##cbd5e... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6317:6322" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="6323:6331" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="6333:6366" ph="&lt;div class=&quot;container mt-5 mb-5... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6368:6387" ph="    &lt;!-- HEADER -... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6388:6420" ph="    &lt;div class=&quot;request-header... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6421:6433" ph="        &lt;h... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6434:6459" ph="           Blood Reques... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6460:6473" ph="        &lt;/h... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6474:6544" ph="        &lt;p class=&quot;opacity-75&quot;&gt;Manage and respond to blood requests&lt;/... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6545:6555" ph="    &lt;/div&gt;... %}" />
+                    <marker date="1770618949263" expanded="true" signature="6557:6575" ph="    &lt;!-- STATS -... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7010:7028" ph="    &lt;!-- TABLE -... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7029:7059" ph="    &lt;div class=&quot;request-card... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7060:7081" ph="        {% if data ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7082:7120" ph="        &lt;div class=&quot;table-responsive... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7121:7171" ph="            &lt;table class=&quot;table table-hover mb-0... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7172:7195" ph="                &lt;thea... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7196:7220" ph="                    &lt;t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7221:7258" ph="                        &lt;th&gt;User&lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7259:7303" ph="                        &lt;th&gt;Blood Group&lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7304:7344" ph="                        &lt;th&gt;Details&lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7345:7382" ph="                        &lt;th&gt;unit&lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7383:7420" ph="                        &lt;th&gt;Date&lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7421:7460" ph="                        &lt;th&gt;action&lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7461:7520" ph="                        &lt;th class=&quot;text-center&quot;&gt;Action&lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7521:7546" ph="                    &lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7547:7571" ph="                &lt;/thea... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7572:7595" ph="                &lt;tbod... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7596:7635" ph="                    {% for i in data ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7636:7660" ph="                    &lt;t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7661:7689" ph="                        &lt;t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7690:7757" ph="                            &lt;div class=&quot;d-flex align-items-center... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7758:7796" ph="                                &lt;span class=&quot;user-avatar... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7797:7872" ph="                                    {{ i.LOGIN.username|slice:&quot;:1&quot;|upper ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7873:7912" ph="                                &lt;/spa... %}" />
+                    <marker date="1770618949263" expanded="true" signature="7913:8000" ph="                                &lt;span class=&quot;fw-semibold&quot;&gt;{{ i.LOGIN.username }}&lt;/spa... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8001:8035" ph="                            &lt;/di... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8036:8065" ph="                        &lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8067:8095" ph="                        &lt;t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8096:8130" ph="                            &lt;span class=&quot;badge bg-danger fs-6... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8131:8182" ph="                                {{ i.blood_group ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8183:8218" ph="                            &lt;/spa... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8219:8248" ph="                        &lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8250:8297" ph="                        &lt;td class=&quot;text-muted... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8298:8346" ph="                            {{ i.details }}&lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8348:8376" ph="                        &lt;t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8377:8423" ph="                            {{ i.blood_unit ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8424:8453" ph="                        &lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8454:8482" ph="                        &lt;t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8483:8523" ph="                            {{ i.date ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8524:8553" ph="                        &lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8557:8605" ph="                        &lt;td class=&quot;text-center... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8606:8664" ph="                            {% if i.status == &quot;pending&quot; ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8665:8750" ph="                                &lt;a href=&quot;/myapp/AcceptBloodRequest/{{ i.id }}/##abou... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8751:8816" ph="                                   class=&quot;action-btn btn-accept... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8817:8859" ph="                                    Acce... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8860:8896" ph="                                &lt;/... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8897:8982" ph="                                &lt;a href=&quot;/myapp/RejectBloodRequest/{{ i.id }}/##abou... %}" />
+                    <marker date="1770618949263" expanded="true" signature="8983:9048" ph="                                   class=&quot;action-btn btn-reject... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9049:9091" ph="                                    Reje... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9092:9128" ph="                                &lt;/... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9129:9167" ph="                            {% else ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9168:9212" ph="                              {{ i.status ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9213:9252" ph="                            {% endif ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9253:9282" ph="                        &lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9283:9308" ph="                    &lt;/t... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9309:9341" ph="                    {% endfor ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9342:9366" ph="                &lt;/tbod... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9367:9387" ph="            &lt;/tabl... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9388:9402" ph="        &lt;/di... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9403:9421" ph="        {% else ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9422:9455" ph="        &lt;div class=&quot;empty-state... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9456:9495" ph="            &lt;i class=&quot;bi bi-inbox&quot;&gt;&lt;/... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9496:9534" ph="            &lt;h4&gt;No Blood Requests&lt;/h... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9535:9611" ph="            &lt;p class=&quot;text-muted&quot;&gt;No blood requests available right now.&lt;/... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9612:9626" ph="        &lt;/di... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9627:9646" ph="        {% endif ... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9647:9657" ph="    &lt;/div&gt;... %}" />
+                    <marker date="1770618949263" expanded="true" signature="9659:9665" ph="..." />
+                    <marker date="1770618949263" expanded="true" signature="9667:9681" ph="{% endblock ... %}" />
+                  </folding>
+                </state>
+              </provider>
+            </entry>
+          </file>
+        </leaf>
+      </split-second>
+    </splitter>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>user_viewhospital</find>
+      <find>patient_view_donor_requests</find>
+      <find>patient_view_assigned_donor</find>
+      <find>blood_request</find>
+      <find>Manage_patients_detials</find>
+      <find>View_blood_request</find>
+      <find>my_organ_donors</find>
+      <find>vieworgenrequest</find>
+      <find>View_blood_bank</find>
+      <find>verify_hospital</find>
+      <find>view_feedback</find>
+      <find>view_complaint</find>
+      <find>sign</find>
+      <find>view_stock_update</find>
+      <find>view_others_blood_request</find>
+      <find>count</find>
+      <find>user_donatedonate_blood</find>
+      <find>top</find>
+      <find>blood_re</find>
+      <find>viewBloo</find>
+      <find>view_blood_responses</find>
+      <find>viewBloodRequest</find>
+      <find>viewBloodRequestsAndFrequentDonors</find>
+      <find>request-card</find>
+      <find>logins</find>
+      <find>reque</find>
+      <find>request.u</find>
+      <find>request.sess</find>
+      <find>animation</find>
+      <find>accept</find>
+    </findStrings>
+    <replaceStrings>
+      <replace>admin</replace>
+    </replaceStrings>
+  </component>
+  <component name="IdeDocumentHistory">
+    <option name="CHANGED_PATHS">
+      <list>
+        <option value="$PROJECT_DIR$/static/adminhome/index.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/Details.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/View_request_status.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/organ_donar_details.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/matching_patient.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/REquest.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/View_other_organ_request.html" />
+        <option value="$PROJECT_DIR$/templates/blood_bank.html" />
+        <option value="$PROJECT_DIR$/ds/blood-test.csv" />
+        <option value="$PROJECT_DIR$/ds/blood-train.csv" />
+        <option value="$PROJECT_DIR$/myapp/frequent_pattern.py" />
+        <option value="$USER_HOME$/AppData/Local/Programs/Python/Python36/Lib/site-packages/django/contrib/auth/models.py" />
+        <option value="$PROJECT_DIR$/blood_donation/settings.py" />
+        <option value="$PROJECT_DIR$/templates/Hospital/viewdonernew.html" />
+        <option value="$PROJECT_DIR$/templates/admin1/add orgen.html" />
+        <option value="$PROJECT_DIR$/templates/admin1/manage orgen.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/hospital_view_others_hospital_matchin_orgon.html" />
+        <option value="$PROJECT_DIR$/templates/blood bank/view response.html" />
+        <option value="$PROJECT_DIR$/templates/blood bank/bloodstockupdate.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/View_matching_organ_details.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/add orgen details.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/Add_patient.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/edit orgen details.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/edit_patient.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/Blood.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/edit_bloodbank.html" />
+        <option value="$PROJECT_DIR$/templates/admin1/send reply.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/other_hospital_organ_request.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/organrequest.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/blood_request_page.html" />
+        <option value="$PROJECT_DIR$/templates/blood bank/updatecount.html" />
+        <option value="$PROJECT_DIR$/templates/blood bank/view bloodstock.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/Manage_patients_detials.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/View_blood_request.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/view my organ donors.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/View_organ_request_status.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/View_blood_bank.html" />
+        <option value="$PROJECT_DIR$/templates/admin1/verify hospital.html" />
+        <option value="$PROJECT_DIR$/templates/admin1/view feedback.html" />
+        <option value="$PROJECT_DIR$/templates/admin1/view complaint.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/hospital_index.html" />
+        <option value="$PROJECT_DIR$/templates/Hospital/view bloodstock.html" />
+        <option value="$PROJECT_DIR$/myapp/models.py" />
+        <option value="$PROJECT_DIR$/templates/blood bank/blood_bank_home.html" />
+        <option value="$PROJECT_DIR$/myapp/urls.py" />
+        <option value="$PROJECT_DIR$/templates/blood bank/view request.html" />
+        <option value="$PROJECT_DIR$/templates/blood bank/view_request_with_donors.html" />
+        <option value="$PROJECT_DIR$/templates/admin1/admin_index.html" />
+        <option value="$PROJECT_DIR$/myapp/views.py" />
+        <option value="$PROJECT_DIR$/templates/Hospital/Register.html" />
+        <option value="$PROJECT_DIR$/templates/index.html" />
+      </list>
+    </option>
+  </component>
+  <component name="JsBuildToolGruntFileManager" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsBuildToolPackageJson" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsGulpfileManager">
+    <detection-done>true</detection-done>
+    <sorting>DEFINITION_ORDER</sorting>
+  </component>
+  <component name="ProjectFrameBounds">
+    <option name="x" value="-9" />
+    <option name="y" value="-9" />
+    <option name="width" value="1938" />
+    <option name="height" value="1038" />
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1">
+      <flattenPackages />
+      <showMembers />
+      <showModules />
+      <showLibraryContents />
+      <hideEmptyPackages />
+      <abbreviatePackageNames />
+      <autoscrollToSource />
+      <autoscrollFromSource />
+      <sortByType />
+      <manualOrder />
+      <foldersAlwaysOnTop value="true" />
+    </navigator>
+    <panes>
+      <pane id="Scope" />
+      <pane id="ProjectPane">
+        <subPane>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="blood_donation" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="External Libraries" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ExternalLibrariesNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="&lt; Python 3.10.0 (C:\Users\HP\AppData\Local\Programs\Python\Python310\python.exe) &gt;" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.NamedLibraryElementNode" />
+            </PATH_ELEMENT>
+          </PATH>
+          <PATH>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="blood_donation" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ProjectViewProjectNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="External Libraries" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.ExternalLibrariesNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="&lt; Python 3.10.0 (C:\Users\HP\AppData\Local\Programs\Python\Python310\python.exe) &gt;" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.NamedLibraryElementNode" />
+            </PATH_ELEMENT>
+            <PATH_ELEMENT>
+              <option name="myItemId" value="Python310" />
+              <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
+            </PATH_ELEMENT>
+          </PATH>
+        </subPane>
+      </pane>
+      <pane id="Scratches" />
+    </panes>
+  </component>
+  <component name="PropertiesComponent">
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="DefaultHtmlFileTemplate" value="HTML File" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../../smart_health_portal (4)/smart_health_portal" />
+    <property name="settings.editor.selected.configurable" value="com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\hp\PycharmProjects\blood_donation\templates\admin" />
+      <recent name="C:\Users\hp\PycharmProjects\blood_donation\templates" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\HP\Downloads\blood_donation web\blood_donation\templates\Hospital" />
+      <recent name="C:\Users\HP\Downloads\blood_donation web\blood_donation\static\login\images" />
+      <recent name="C:\Users\HP\Downloads\blood_donation web\blood_donation\static\adminhome\assets\img" />
+      <recent name="C:\Users\hp\PycharmProjects\blood_donation\ds" />
+      <recent name="C:\Users\hp\PycharmProjects\blood_donation\templates\Hospital" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="RunManager" selected="Django server.blood_donation">
+    <configuration default="false" name="frequent_pattern" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/myapp" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="blood_donation" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/myapp/frequent_pattern.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <method />
+    </configuration>
+    <configuration default="true" type="DjangoTestsConfigurationType" factoryName="Django tests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="blood_donation" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="TARGET" value="" />
+      <option name="SETTINGS_FILE" value="" />
+      <option name="CUSTOM_SETTINGS" value="false" />
+      <option name="USE_OPTIONS" value="false" />
+      <option name="OPTIONS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavaScriptTestRunnerJest" factoryName="Jest">
+      <node-interpreter value="project" />
+      <working-dir value="" />
+      <envs />
+      <scope-kind value="ALL" />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavaScriptTestRunnerProtractor" factoryName="Protractor">
+      <config-file value="" />
+      <node-interpreter value="project" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="JavascriptDebugType" factoryName="JavaScript Debug">
+      <method />
+    </configuration>
+    <configuration default="true" type="PyBehaveRunConfigurationType" factoryName="Behave">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="blood_donation" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="ADDITIONAL_ARGS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="PyLettuceRunConfigurationType" factoryName="Lettuce">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="blood_donation" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="ADDITIONAL_ARGS" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="Python.DjangoServer" factoryName="Django server">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="blood_donation" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method />
+    </configuration>
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="blood_donation" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <method />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <module name="blood_donation" />
+      <method />
+    </configuration>
+    <configuration default="true" type="js.build_tools.gulp" factoryName="Gulp.js">
+      <node-interpreter>project</node-interpreter>
+      <node-options />
+      <gulpfile />
+      <tasks />
+      <arguments />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="js.build_tools.npm" factoryName="npm">
+      <command value="run" />
+      <scripts />
+      <node-interpreter value="project" />
+      <envs />
+      <method />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Doctests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="blood_donation" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="CLASS_NAME" value="" />
+      <option name="METHOD_NAME" value="" />
+      <option name="FOLDER_NAME" value="" />
+      <option name="TEST_TYPE" value="TEST_SCRIPT" />
+      <option name="PATTERN" value="" />
+      <option name="USE_PATTERN" value="false" />
+      <method />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Unittests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="blood_donation" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;.&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method />
+    </configuration>
+    <configuration default="false" name="blood_donation" type="Python.DjangoServer" factoryName="Django server" singleton="true">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="DJANGO_SETTINGS_MODULE" value="blood_donation.settings" />
+      </envs>
+      <option name="SDK_HOME" value="C:\Users\HP\AppData\Local\Programs\Python\Python310\python.exe" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="blood_donation" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="0.0.0.0" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="http://127.0.0.1:8000/myapp/logins" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method />
+    </configuration>
+    <list size="2">
+      <item index="0" class="java.lang.String" itemvalue="Django server.blood_donation" />
+      <item index="1" class="java.lang.String" itemvalue="Python.frequent_pattern" />
+    </list>
+    <recent_temporary>
+      <list size="1">
+        <item index="0" class="java.lang.String" itemvalue="Python.frequent_pattern" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="ShelveChangesManager" show_recycled="false">
+    <option name="remove_strategy" value="false" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7e0323b0-9aea-452e-98b6-00d715d3f45c" name="Default" comment="" />
+      <created>1756544647808</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756544647808</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="ToolWindowManager">
+    <frame x="-9" y="-9" width="1938" height="1038" extended-state="6" />
+    <layout>
+      <window_info id="Project" active="true" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.24865736" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
+      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="10" side_tool="true" content_ui="tabs" />
+      <window_info id="Database" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.47651777" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="false" weight="0.33" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
+      <window_info id="Python Console" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
+      <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32875144" sideWeight="0.5" order="8" side_tool="false" content_ui="tabs" />
+      <window_info id="Debug" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.39976552" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="true" content_ui="tabs" />
+      <window_info id="Data View" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32980332" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+      <window_info id="Cvs" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
+      <window_info id="Message" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Commander" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
+      <window_info id="Inspection" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
+      <window_info id="Hierarchy" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="2" side_tool="false" content_ui="combo" />
+      <window_info id="Find" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.3289689" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+      <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
+    </layout>
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="processedProjectFiles" value="true" />
+  </component>
+  <component name="VcsContentAnnotationSettings">
+    <option name="myLimit" value="2678400000" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/myapp/views.py</url>
+          <line>344</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/myapp/views.py</url>
+          <line>373</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/myapp/views.py</url>
+          <line>1065</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+      </breakpoints>
+      <option name="time" value="6" />
+    </breakpoint-manager>
+    <watches-manager />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/templates/blood_bank.html" />
+    <entry file="file://$USER_HOME$/AppData/Local/Programs/Python/Python310/Lib/site-packages/django/core/handlers/base.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3822">
+          <caret line="196" column="0" lean-forward="false" selection-start-line="196" selection-start-column="0" selection-end-line="196" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ds/blood-test.csv">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="2" lean-forward="false" selection-start-line="0" selection-start-column="2" selection-end-line="0" selection-end-column="2" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ds/blood-train.csv">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="126">
+          <caret line="6" column="16" lean-forward="false" selection-start-line="6" selection-start-column="16" selection-end-line="6" selection-end-column="16" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$USER_HOME$/AppData/Local/Programs/Python/Python36/Lib/site-packages/django/contrib/auth/models.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="63">
+          <caret line="3" column="0" lean-forward="false" selection-start-line="3" selection-start-column="0" selection-end-line="3" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/organ_donar_details.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="315">
+          <caret line="15" column="22" lean-forward="false" selection-start-line="15" selection-start-column="22" selection-end-line="15" selection-end-column="22" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/frequent_pattern.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="399">
+          <caret line="22" column="26" lean-forward="false" selection-start-line="22" selection-start-column="4" selection-end-line="22" selection-end-column="26" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/hospital_view_others_hospital_matchin_orgon.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2394">
+          <caret line="114" column="10" lean-forward="false" selection-start-line="114" selection-start-column="10" selection-end-line="114" selection-end-column="10" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/tests.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="63">
+          <caret line="3" column="0" lean-forward="false" selection-start-line="3" selection-start-column="0" selection-end-line="3" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/static/adminhome/index.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="63">
+          <caret line="3" column="6" lean-forward="false" selection-start-line="3" selection-start-column="6" selection-end-line="3" selection-end-column="6" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/blood bank/view response.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="84">
+          <caret line="91" column="21" lean-forward="false" selection-start-line="91" selection-start-column="21" selection-end-line="91" selection-end-column="21" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/admin1/add orgen.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="182">
+          <caret line="87" column="25" lean-forward="false" selection-start-line="87" selection-start-column="25" selection-end-line="87" selection-end-column="25" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/View_matching_organ_details.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="295">
+          <caret line="199" column="41" lean-forward="false" selection-start-line="199" selection-start-column="41" selection-end-line="199" selection-end-column="41" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/Add_patient.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="190">
+          <caret line="75" column="14" lean-forward="false" selection-start-line="82" selection-start-column="0" selection-end-line="264" selection-end-column="14" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/edit orgen details.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="232">
+          <caret line="237" column="0" lean-forward="false" selection-start-line="237" selection-start-column="0" selection-end-line="237" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/edit_patient.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2604">
+          <caret line="124" column="14" lean-forward="false" selection-start-line="124" selection-start-column="14" selection-end-line="124" selection-end-column="14" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/edit_bloodbank.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="5103">
+          <caret line="243" column="0" lean-forward="false" selection-start-line="243" selection-start-column="0" selection-end-line="243" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/admin1/send reply.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1617">
+          <caret line="77" column="5" lean-forward="false" selection-start-line="77" selection-start-column="5" selection-end-line="77" selection-end-column="5" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/other_hospital_organ_request.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="4599">
+          <caret line="219" column="29" lean-forward="false" selection-start-line="219" selection-start-column="29" selection-end-line="219" selection-end-column="29" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/organrequest.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1596">
+          <caret line="76" column="45" lean-forward="false" selection-start-line="76" selection-start-column="45" selection-end-line="76" selection-end-column="45" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/blood_request_page.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="273">
+          <caret line="49" column="28" lean-forward="false" selection-start-line="49" selection-start-column="28" selection-end-line="49" selection-end-column="28" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/add orgen details.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="200">
+          <caret line="105" column="0" lean-forward="false" selection-start-line="105" selection-start-column="0" selection-end-line="105" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/Manage_patients_detials.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2898">
+          <caret line="138" column="5" lean-forward="false" selection-start-line="138" selection-start-column="5" selection-end-line="138" selection-end-column="5" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/View_blood_request.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1071">
+          <caret line="51" column="18" lean-forward="false" selection-start-line="51" selection-start-column="18" selection-end-line="51" selection-end-column="18" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/view my organ donors.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1827">
+          <caret line="87" column="24" lean-forward="false" selection-start-line="87" selection-start-column="24" selection-end-line="87" selection-end-column="24" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/View_blood_bank.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3528">
+          <caret line="168" column="17" lean-forward="false" selection-start-line="168" selection-start-column="17" selection-end-line="168" selection-end-column="17" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/blood bank/view bloodstock.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2184">
+          <caret line="104" column="84" lean-forward="false" selection-start-line="104" selection-start-column="84" selection-end-line="104" selection-end-column="84" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/blood bank/bloodstockupdate.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="4389">
+          <caret line="209" column="4" lean-forward="false" selection-start-line="215" selection-start-column="0" selection-end-line="215" selection-end-column="14" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/viewdonernew.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="756">
+          <caret line="36" column="13" lean-forward="false" selection-start-line="36" selection-start-column="13" selection-end-line="36" selection-end-column="13" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/View_request_status.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="672">
+          <caret line="32" column="17" lean-forward="false" selection-start-line="32" selection-start-column="17" selection-end-line="32" selection-end-column="17" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/View_organ_request_status.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1407">
+          <caret line="67" column="15" lean-forward="false" selection-start-line="56" selection-start-column="0" selection-end-line="57" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/hospital_index.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3570">
+          <caret line="170" column="20" lean-forward="false" selection-start-line="170" selection-start-column="20" selection-end-line="170" selection-end-column="20" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/view bloodstock.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="294">
+          <caret line="14" column="5" lean-forward="false" selection-start-line="14" selection-start-column="5" selection-end-line="14" selection-end-column="5" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/blood bank/blood_bank_home.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1449">
+          <caret line="69" column="44" lean-forward="false" selection-start-line="69" selection-start-column="44" selection-end-line="69" selection-end-column="44" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="105">
+          <caret line="5" column="0" lean-forward="false" selection-start-line="5" selection-start-column="0" selection-end-line="5" selection-end-column="0" />
+          <folding>
+            <marker date="1770610912407" expanded="true" signature="3931:5549" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/blood bank/view request.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="6762">
+          <caret line="322" column="0" lean-forward="false" selection-start-line="322" selection-start-column="0" selection-end-line="322" selection-end-column="0" />
+          <folding>
+            <marker date="1770618949263" expanded="true" signature="2732:2779" ph="{% extends &quot;blood bank/blood_bank_home.html&quot; ... %}" />
+            <marker date="1770618949263" expanded="true" signature="2780:2796" ph="{% block body ... %}" />
+            <marker date="1770618949263" expanded="true" signature="2798:2805" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="2806:2844" ph="    /* ---------- HEADER ---------- ... %}" />
+            <marker date="1770618949263" expanded="true" signature="2845:2866" ph="    .request-header... %}" />
+            <marker date="1770618949263" expanded="true" signature="2867:2937" ph="        background: linear-gradient(135deg, ##e53e3e 0%, ##c53030 100%... %}" />
+            <marker date="1770618949263" expanded="true" signature="2938:2959" ph="        color: whit... %}" />
+            <marker date="1770618949263" expanded="true" signature="2960:2984" ph="        padding: 35px ... %}" />
+            <marker date="1770618949263" expanded="true" signature="2985:3013" ph="        border-radius: 15p... %}" />
+            <marker date="1770618949263" expanded="true" signature="3014:3042" ph="        margin-bottom: 30p... %}" />
+            <marker date="1770618949263" expanded="true" signature="3043:3100" ph="        box-shadow: 0 8px 24px rgba(232, 240, 217, 0.35... %}" />
+            <marker date="1770618949263" expanded="true" signature="3101:3128" ph="        text-align: cente... %}" />
+            <marker date="1770618949263" expanded="true" signature="3129:3134" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="3136:3178" ph="    /* ---------- STATS CARD ---------- ... %}" />
+            <marker date="1770618949263" expanded="true" signature="3179:3196" ph="    .stats-card... %}" />
+            <marker date="1770618949263" expanded="true" signature="3197:3223" ph="        background: whit... %}" />
+            <marker date="1770618949263" expanded="true" signature="3224:3252" ph="        border-radius: 12p... %}" />
+            <marker date="1770618949263" expanded="true" signature="3253:3275" ph="        padding: 20p... %}" />
+            <marker date="1770618949263" expanded="true" signature="3276:3303" ph="        text-align: cente... %}" />
+            <marker date="1770618949263" expanded="true" signature="3304:3352" ph="        box-shadow: 0 4px 12px rgba(0,0,0,0.08... %}" />
+            <marker date="1770618949263" expanded="true" signature="3353:3387" ph="        transition: all 0.3s eas... %}" />
+            <marker date="1770618949263" expanded="true" signature="3388:3426" ph="        border: 2px solid transparen... %}" />
+            <marker date="1770618949263" expanded="true" signature="3427:3432" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="3434:3457" ph="    .stats-card:hover... %}" />
+            <marker date="1770618949263" expanded="true" signature="3458:3494" ph="        transform: translateY(-5px... %}" />
+            <marker date="1770618949263" expanded="true" signature="3495:3543" ph="        box-shadow: 0 8px 24px rgba(0,0,0,0.15... %}" />
+            <marker date="1770618949263" expanded="true" signature="3544:3574" ph="        border-color: ##e53e3... %}" />
+            <marker date="1770618949263" expanded="true" signature="3575:3580" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="3582:3610" ph="    .stats-card .stat-icon... %}" />
+            <marker date="1770618949263" expanded="true" signature="3611:3635" ph="        font-size: 32p... %}" />
+            <marker date="1770618949263" expanded="true" signature="3636:3664" ph="        margin-bottom: 10p... %}" />
+            <marker date="1770618949263" expanded="true" signature="3665:3688" ph="        color: ##e53e3... %}" />
+            <marker date="1770618949263" expanded="true" signature="3689:3694" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="3696:3725" ph="    .stats-card .stat-value... %}" />
+            <marker date="1770618949263" expanded="true" signature="3726:3750" ph="        font-size: 28p... %}" />
+            <marker date="1770618949263" expanded="true" signature="3751:3776" ph="        font-weight: 70... %}" />
+            <marker date="1770618949263" expanded="true" signature="3777:3800" ph="        color: ##2d374... %}" />
+            <marker date="1770618949263" expanded="true" signature="3801:3806" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="3808:3837" ph="    .stats-card .stat-label... %}" />
+            <marker date="1770618949263" expanded="true" signature="3838:3862" ph="        font-size: 14p... %}" />
+            <marker date="1770618949263" expanded="true" signature="3863:3886" ph="        color: ##71809... %}" />
+            <marker date="1770618949263" expanded="true" signature="3887:3921" ph="        text-transform: uppercas... %}" />
+            <marker date="1770618949263" expanded="true" signature="3922:3927" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="3929:3971" ph="    /* ---------- TABLE CARD ---------- ... %}" />
+            <marker date="1770618949263" expanded="true" signature="3972:3991" ph="    .request-card... %}" />
+            <marker date="1770618949263" expanded="true" signature="3992:4018" ph="        background: whit... %}" />
+            <marker date="1770618949263" expanded="true" signature="4019:4047" ph="        border-radius: 15p... %}" />
+            <marker date="1770618949263" expanded="true" signature="4048:4095" ph="        box-shadow: 0 8px 24px rgba(0,0,0,0.1... %}" />
+            <marker date="1770618949263" expanded="true" signature="4096:4121" ph="        overflow: hidde... %}" />
+            <marker date="1770618949263" expanded="true" signature="4122:4127" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="4129:4147" ph="    .table thead... %}" />
+            <marker date="1770618949263" expanded="true" signature="4148:4218" ph="        background: linear-gradient(135deg, ##e53e3e 0%, ##c53030 100%... %}" />
+            <marker date="1770618949263" expanded="true" signature="4219:4240" ph="        color: whit... %}" />
+            <marker date="1770618949263" expanded="true" signature="4241:4246" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="4248:4269" ph="    .table thead th... %}" />
+            <marker date="1770618949263" expanded="true" signature="4270:4291" ph="        border: non... %}" />
+            <marker date="1770618949263" expanded="true" signature="4292:4314" ph="        padding: 18p... %}" />
+            <marker date="1770618949263" expanded="true" signature="4315:4340" ph="        font-weight: 60... %}" />
+            <marker date="1770618949263" expanded="true" signature="4341:4346" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="4348:4369" ph="    .table tbody tr... %}" />
+            <marker date="1770618949263" expanded="true" signature="4370:4404" ph="        transition: all 0.3s eas... %}" />
+            <marker date="1770618949263" expanded="true" signature="4405:4410" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="4412:4439" ph="    .table tbody tr:hover... %}" />
+            <marker date="1770618949263" expanded="true" signature="4440:4474" ph="        background-color: ##fff5f... %}" />
+            <marker date="1770618949263" expanded="true" signature="4475:4506" ph="        transform: scale(1.01... %}" />
+            <marker date="1770618949263" expanded="true" signature="4507:4512" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="4514:4535" ph="    .table tbody td... %}" />
+            <marker date="1770618949263" expanded="true" signature="4536:4558" ph="        padding: 18p... %}" />
+            <marker date="1770618949263" expanded="true" signature="4559:4590" ph="        vertical-align: middl... %}" />
+            <marker date="1770618949263" expanded="true" signature="4591:4596" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="4598:4641" ph="    /* ---------- USER AVATAR ---------- ... %}" />
+            <marker date="1770618949263" expanded="true" signature="4642:4660" ph="    .user-avatar... %}" />
+            <marker date="1770618949263" expanded="true" signature="4661:4681" ph="        width: 40p... %}" />
+            <marker date="1770618949263" expanded="true" signature="4682:4703" ph="        height: 40p... %}" />
+            <marker date="1770618949263" expanded="true" signature="4704:4731" ph="        border-radius: 50... %}" />
+            <marker date="1770618949263" expanded="true" signature="4732:4802" ph="        background: linear-gradient(135deg, ##e53e3e 0%, ##c53030 100%... %}" />
+            <marker date="1770618949263" expanded="true" signature="4803:4824" ph="        color: whit... %}" />
+            <marker date="1770618949263" expanded="true" signature="4825:4854" ph="        display: inline-fle... %}" />
+            <marker date="1770618949263" expanded="true" signature="4855:4883" ph="        align-items: cente... %}" />
+            <marker date="1770618949263" expanded="true" signature="4884:4916" ph="        justify-content: cente... %}" />
+            <marker date="1770618949263" expanded="true" signature="4917:4942" ph="        font-weight: 70... %}" />
+            <marker date="1770618949263" expanded="true" signature="4943:4970" ph="        margin-right: 10p... %}" />
+            <marker date="1770618949263" expanded="true" signature="4971:4976" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="4978:5023" ph="    /* ---------- STATUS BADGES ---------- ... %}" />
+            <marker date="1770618949263" expanded="true" signature="5024:5044" ph="    .badge-pending... %}" />
+            <marker date="1770618949263" expanded="true" signature="5045:5079" ph="        background-color: ##f6ad5... %}" />
+            <marker date="1770618949263" expanded="true" signature="5080:5103" ph="        color: ##1a202... %}" />
+            <marker date="1770618949263" expanded="true" signature="5104:5130" ph="        padding: 6px 14p... %}" />
+            <marker date="1770618949263" expanded="true" signature="5131:5159" ph="        border-radius: 20p... %}" />
+            <marker date="1770618949263" expanded="true" signature="5160:5185" ph="        font-weight: 60... %}" />
+            <marker date="1770618949263" expanded="true" signature="5186:5191" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="5193:5214" ph="    .badge-accepted... %}" />
+            <marker date="1770618949263" expanded="true" signature="5215:5249" ph="        background-color: ##38a16... %}" />
+            <marker date="1770618949263" expanded="true" signature="5250:5271" ph="        color: whit... %}" />
+            <marker date="1770618949263" expanded="true" signature="5272:5298" ph="        padding: 6px 14p... %}" />
+            <marker date="1770618949263" expanded="true" signature="5299:5327" ph="        border-radius: 20p... %}" />
+            <marker date="1770618949263" expanded="true" signature="5328:5353" ph="        font-weight: 60... %}" />
+            <marker date="1770618949263" expanded="true" signature="5354:5359" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="5361:5382" ph="    .badge-rejected... %}" />
+            <marker date="1770618949263" expanded="true" signature="5383:5417" ph="        background-color: ##e53e3... %}" />
+            <marker date="1770618949263" expanded="true" signature="5418:5439" ph="        color: whit... %}" />
+            <marker date="1770618949263" expanded="true" signature="5440:5466" ph="        padding: 6px 14p... %}" />
+            <marker date="1770618949263" expanded="true" signature="5467:5495" ph="        border-radius: 20p... %}" />
+            <marker date="1770618949263" expanded="true" signature="5496:5521" ph="        font-weight: 60... %}" />
+            <marker date="1770618949263" expanded="true" signature="5522:5527" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="5529:5575" ph="    /* ---------- ACTION BUTTONS ---------- ... %}" />
+            <marker date="1770618949263" expanded="true" signature="5576:5593" ph="    .action-btn... %}" />
+            <marker date="1770618949263" expanded="true" signature="5594:5620" ph="        padding: 8px 16p... %}" />
+            <marker date="1770618949263" expanded="true" signature="5621:5649" ph="        border-radius: 20p... %}" />
+            <marker date="1770618949263" expanded="true" signature="5650:5675" ph="        font-weight: 60... %}" />
+            <marker date="1770618949263" expanded="true" signature="5676:5706" ph="        text-decoration: non... %}" />
+            <marker date="1770618949263" expanded="true" signature="5707:5727" ph="        margin: 2p... %}" />
+            <marker date="1770618949263" expanded="true" signature="5728:5758" ph="        display: inline-bloc... %}" />
+            <marker date="1770618949263" expanded="true" signature="5759:5784" ph="        transition: 0.3... %}" />
+            <marker date="1770618949263" expanded="true" signature="5785:5790" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="5792:5809" ph="    .btn-accept... %}" />
+            <marker date="1770618949263" expanded="true" signature="5810:5880" ph="        background: linear-gradient(135deg, ##48bb78 0%, ##38a169 100%... %}" />
+            <marker date="1770618949263" expanded="true" signature="5881:5902" ph="        color: whit... %}" />
+            <marker date="1770618949263" expanded="true" signature="5903:5908" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="5910:5927" ph="    .btn-reject... %}" />
+            <marker date="1770618949263" expanded="true" signature="5928:5998" ph="        background: linear-gradient(135deg, ##f56565 0%, ##e53e3e 100%... %}" />
+            <marker date="1770618949263" expanded="true" signature="5999:6020" ph="        color: whit... %}" />
+            <marker date="1770618949263" expanded="true" signature="6021:6026" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="6028:6050" ph="    .btn-accept:hove... %}" />
+            <marker date="1770618949263" expanded="true" signature="6051:6074" ph="    .btn-reject:hover... %}" />
+            <marker date="1770618949263" expanded="true" signature="6075:6096" ph="        opacity: 0.... %}" />
+            <marker date="1770618949263" expanded="true" signature="6097:6118" ph="        color: whit... %}" />
+            <marker date="1770618949263" expanded="true" signature="6119:6124" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="6126:6169" ph="    /* ---------- EMPTY STATE ---------- ... %}" />
+            <marker date="1770618949263" expanded="true" signature="6170:6188" ph="    .empty-state... %}" />
+            <marker date="1770618949263" expanded="true" signature="6189:6216" ph="        text-align: cente... %}" />
+            <marker date="1770618949263" expanded="true" signature="6217:6239" ph="        padding: 60p... %}" />
+            <marker date="1770618949263" expanded="true" signature="6240:6245" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="6247:6267" ph="    .empty-state i... %}" />
+            <marker date="1770618949263" expanded="true" signature="6268:6292" ph="        font-size: 80p... %}" />
+            <marker date="1770618949263" expanded="true" signature="6293:6316" ph="        color: ##cbd5e... %}" />
+            <marker date="1770618949263" expanded="true" signature="6317:6322" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="6323:6331" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="6333:6366" ph="&lt;div class=&quot;container mt-5 mb-5... %}" />
+            <marker date="1770618949263" expanded="true" signature="6368:6387" ph="    &lt;!-- HEADER -... %}" />
+            <marker date="1770618949263" expanded="true" signature="6388:6420" ph="    &lt;div class=&quot;request-header... %}" />
+            <marker date="1770618949263" expanded="true" signature="6421:6433" ph="        &lt;h... %}" />
+            <marker date="1770618949263" expanded="true" signature="6434:6459" ph="           Blood Reques... %}" />
+            <marker date="1770618949263" expanded="true" signature="6460:6473" ph="        &lt;/h... %}" />
+            <marker date="1770618949263" expanded="true" signature="6474:6544" ph="        &lt;p class=&quot;opacity-75&quot;&gt;Manage and respond to blood requests&lt;/... %}" />
+            <marker date="1770618949263" expanded="true" signature="6545:6555" ph="    &lt;/div&gt;... %}" />
+            <marker date="1770618949263" expanded="true" signature="6557:6575" ph="    &lt;!-- STATS -... %}" />
+            <marker date="1770618949263" expanded="true" signature="7010:7028" ph="    &lt;!-- TABLE -... %}" />
+            <marker date="1770618949263" expanded="true" signature="7029:7059" ph="    &lt;div class=&quot;request-card... %}" />
+            <marker date="1770618949263" expanded="true" signature="7060:7081" ph="        {% if data ... %}" />
+            <marker date="1770618949263" expanded="true" signature="7082:7120" ph="        &lt;div class=&quot;table-responsive... %}" />
+            <marker date="1770618949263" expanded="true" signature="7121:7171" ph="            &lt;table class=&quot;table table-hover mb-0... %}" />
+            <marker date="1770618949263" expanded="true" signature="7172:7195" ph="                &lt;thea... %}" />
+            <marker date="1770618949263" expanded="true" signature="7196:7220" ph="                    &lt;t... %}" />
+            <marker date="1770618949263" expanded="true" signature="7221:7258" ph="                        &lt;th&gt;User&lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="7259:7303" ph="                        &lt;th&gt;Blood Group&lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="7304:7344" ph="                        &lt;th&gt;Details&lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="7345:7382" ph="                        &lt;th&gt;unit&lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="7383:7420" ph="                        &lt;th&gt;Date&lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="7421:7460" ph="                        &lt;th&gt;action&lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="7461:7520" ph="                        &lt;th class=&quot;text-center&quot;&gt;Action&lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="7521:7546" ph="                    &lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="7547:7571" ph="                &lt;/thea... %}" />
+            <marker date="1770618949263" expanded="true" signature="7572:7595" ph="                &lt;tbod... %}" />
+            <marker date="1770618949263" expanded="true" signature="7596:7635" ph="                    {% for i in data ... %}" />
+            <marker date="1770618949263" expanded="true" signature="7636:7660" ph="                    &lt;t... %}" />
+            <marker date="1770618949263" expanded="true" signature="7661:7689" ph="                        &lt;t... %}" />
+            <marker date="1770618949263" expanded="true" signature="7690:7757" ph="                            &lt;div class=&quot;d-flex align-items-center... %}" />
+            <marker date="1770618949263" expanded="true" signature="7758:7796" ph="                                &lt;span class=&quot;user-avatar... %}" />
+            <marker date="1770618949263" expanded="true" signature="7797:7872" ph="                                    {{ i.LOGIN.username|slice:&quot;:1&quot;|upper ... %}" />
+            <marker date="1770618949263" expanded="true" signature="7873:7912" ph="                                &lt;/spa... %}" />
+            <marker date="1770618949263" expanded="true" signature="7913:8000" ph="                                &lt;span class=&quot;fw-semibold&quot;&gt;{{ i.LOGIN.username }}&lt;/spa... %}" />
+            <marker date="1770618949263" expanded="true" signature="8001:8035" ph="                            &lt;/di... %}" />
+            <marker date="1770618949263" expanded="true" signature="8036:8065" ph="                        &lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="8067:8095" ph="                        &lt;t... %}" />
+            <marker date="1770618949263" expanded="true" signature="8096:8130" ph="                            &lt;span class=&quot;badge bg-danger fs-6... %}" />
+            <marker date="1770618949263" expanded="true" signature="8131:8182" ph="                                {{ i.blood_group ... %}" />
+            <marker date="1770618949263" expanded="true" signature="8183:8218" ph="                            &lt;/spa... %}" />
+            <marker date="1770618949263" expanded="true" signature="8219:8248" ph="                        &lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="8250:8297" ph="                        &lt;td class=&quot;text-muted... %}" />
+            <marker date="1770618949263" expanded="true" signature="8298:8346" ph="                            {{ i.details }}&lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="8348:8376" ph="                        &lt;t... %}" />
+            <marker date="1770618949263" expanded="true" signature="8377:8423" ph="                            {{ i.blood_unit ... %}" />
+            <marker date="1770618949263" expanded="true" signature="8424:8453" ph="                        &lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="8454:8482" ph="                        &lt;t... %}" />
+            <marker date="1770618949263" expanded="true" signature="8483:8523" ph="                            {{ i.date ... %}" />
+            <marker date="1770618949263" expanded="true" signature="8524:8553" ph="                        &lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="8557:8605" ph="                        &lt;td class=&quot;text-center... %}" />
+            <marker date="1770618949263" expanded="true" signature="8606:8664" ph="                            {% if i.status == &quot;pending&quot; ... %}" />
+            <marker date="1770618949263" expanded="true" signature="8665:8750" ph="                                &lt;a href=&quot;/myapp/AcceptBloodRequest/{{ i.id }}/##abou... %}" />
+            <marker date="1770618949263" expanded="true" signature="8751:8816" ph="                                   class=&quot;action-btn btn-accept... %}" />
+            <marker date="1770618949263" expanded="true" signature="8817:8859" ph="                                    Acce... %}" />
+            <marker date="1770618949263" expanded="true" signature="8860:8896" ph="                                &lt;/... %}" />
+            <marker date="1770618949263" expanded="true" signature="8897:8982" ph="                                &lt;a href=&quot;/myapp/RejectBloodRequest/{{ i.id }}/##abou... %}" />
+            <marker date="1770618949263" expanded="true" signature="8983:9048" ph="                                   class=&quot;action-btn btn-reject... %}" />
+            <marker date="1770618949263" expanded="true" signature="9049:9091" ph="                                    Reje... %}" />
+            <marker date="1770618949263" expanded="true" signature="9092:9128" ph="                                &lt;/... %}" />
+            <marker date="1770618949263" expanded="true" signature="9129:9167" ph="                            {% else ... %}" />
+            <marker date="1770618949263" expanded="true" signature="9168:9212" ph="                              {{ i.status ... %}" />
+            <marker date="1770618949263" expanded="true" signature="9213:9252" ph="                            {% endif ... %}" />
+            <marker date="1770618949263" expanded="true" signature="9253:9282" ph="                        &lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="9283:9308" ph="                    &lt;/t... %}" />
+            <marker date="1770618949263" expanded="true" signature="9309:9341" ph="                    {% endfor ... %}" />
+            <marker date="1770618949263" expanded="true" signature="9342:9366" ph="                &lt;/tbod... %}" />
+            <marker date="1770618949263" expanded="true" signature="9367:9387" ph="            &lt;/tabl... %}" />
+            <marker date="1770618949263" expanded="true" signature="9388:9402" ph="        &lt;/di... %}" />
+            <marker date="1770618949263" expanded="true" signature="9403:9421" ph="        {% else ... %}" />
+            <marker date="1770618949263" expanded="true" signature="9422:9455" ph="        &lt;div class=&quot;empty-state... %}" />
+            <marker date="1770618949263" expanded="true" signature="9456:9495" ph="            &lt;i class=&quot;bi bi-inbox&quot;&gt;&lt;/... %}" />
+            <marker date="1770618949263" expanded="true" signature="9496:9534" ph="            &lt;h4&gt;No Blood Requests&lt;/h... %}" />
+            <marker date="1770618949263" expanded="true" signature="9535:9611" ph="            &lt;p class=&quot;text-muted&quot;&gt;No blood requests available right now.&lt;/... %}" />
+            <marker date="1770618949263" expanded="true" signature="9612:9626" ph="        &lt;/di... %}" />
+            <marker date="1770618949263" expanded="true" signature="9627:9646" ph="        {% endif ... %}" />
+            <marker date="1770618949263" expanded="true" signature="9647:9657" ph="    &lt;/div&gt;... %}" />
+            <marker date="1770618949263" expanded="true" signature="9659:9665" ph="..." />
+            <marker date="1770618949263" expanded="true" signature="9667:9681" ph="{% endblock ... %}" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/blood bank/view_request_with_donors.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1932">
+          <caret line="92" column="17" lean-forward="false" selection-start-line="91" selection-start-column="0" selection-end-line="92" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/Blood.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="484">
+          <caret line="144" column="16" lean-forward="false" selection-start-line="144" selection-start-column="16" selection-end-line="144" selection-end-column="16" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/blood bank/updatecount.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="200">
+          <caret line="140" column="11" lean-forward="false" selection-start-line="140" selection-start-column="11" selection-end-line="140" selection-end-column="11" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/admin1/admin_index.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="305">
+          <caret line="79" column="19" lean-forward="false" selection-start-line="79" selection-start-column="19" selection-end-line="79" selection-end-column="19" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/models.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1890">
+          <caret line="94" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="134" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/Hospital/Register.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="10941">
+          <caret line="521" column="45" lean-forward="false" selection-start-line="244" selection-start-column="0" selection-end-line="535" selection-end-column="7" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/index.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="12810">
+          <caret line="610" column="0" lean-forward="false" selection-start-line="611" selection-start-column="22" selection-end-line="611" selection-end-column="31" />
+          <folding>
+            <marker date="1770781060111" expanded="false" signature="551:603" ph="..." />
+            <marker date="1770781060111" expanded="false" signature="1717:1780" ph="..." />
+            <marker date="1770781060111" expanded="false" signature="2216:2227" ph="..." />
+            <marker date="1770781060111" expanded="false" signature="2359:2366" ph="—" />
+            <marker date="1770781060111" expanded="false" signature="2383:2390" ph="—" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/ds/blood-format.csv">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="168">
+          <caret line="8" column="7" lean-forward="false" selection-start-line="8" selection-start-column="7" selection-end-line="8" selection-end-column="7" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/blood_donation/settings.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2646">
+          <caret line="127" column="32" lean-forward="false" selection-start-line="121" selection-start-column="0" selection-end-line="126" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/blood_donation/urls.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="315">
+          <caret line="15" column="3" lean-forward="false" selection-start-line="15" selection-start-column="3" selection-end-line="15" selection-end-column="3" />
+          <folding>
+            <element signature="e#652#684#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/myapp/views.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3003">
+          <caret line="143" column="18" lean-forward="false" selection-start-line="110" selection-start-column="4" selection-end-line="110" selection-end-column="19" />
+          <folding>
+            <element signature="e#0#29#0" expanded="true" />
+            <element signature="e#21523#22711#0" expanded="false" />
+            <marker date="1770627169748" expanded="false" signature="15155:15290" ph="..." />
+            <marker date="1770627169748" expanded="true" signature="29433:29598" ph="..." />
+            <marker date="1770627169748" expanded="true" signature="51453:51875" ph="..." />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/admin1/view complaint.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3003">
+          <caret line="143" column="9" lean-forward="false" selection-start-line="143" selection-start-column="9" selection-end-line="143" selection-end-column="9" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/admin1/manage orgen.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="273">
+          <caret line="13" column="31" lean-forward="false" selection-start-line="13" selection-start-column="31" selection-end-line="13" selection-end-column="31" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/admin1/view feedback.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="100">
+          <caret line="473" column="41" lean-forward="false" selection-start-line="473" selection-start-column="41" selection-end-line="473" selection-end-column="41" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/templates/admin1/verify hospital.html">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="198">
+          <caret line="535" column="25" lean-forward="true" selection-start-line="535" selection-start-column="25" selection-end-line="535" selection-end-column="25" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

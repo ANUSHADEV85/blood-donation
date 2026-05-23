@@ -1,0 +1,53 @@
+{% extends "Hospital/hospital_index.html" %}
+{% block body %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Organ Management</title>
+    <style>
+        /* Place CSS here */
+    </style>
+</head>
+<body>
+
+<div class="table-container">
+    <h2>Organ Donation Records</h2>
+    <table border="2" class="table table-hover">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Place</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Age</th>
+                <th>Blood</th>
+                <th>Organ Type</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+        {% for i in data %}
+            <!-- Example row 1 -->
+            <tr>
+                <td>{{ i.name }}</td>
+                <td>{{ i.place }}</td>
+                <td>{{ i.phone}}</td>
+                <td>{{ i.email }}</td>
+                <td>{{ i.age }}</td>
+                <td>{{ i.blood_group }}</td>
+                <td>{{ i.organ_type }}</td>
+                <td><a href="/myapp/hs_view_other_hs_matchin_orgon/{{ i.blood_group }}/{{ i.organ_type }}/{{ i.age }}/">View matching Organ</a></td>
+
+            </tr>
+            {% endfor %}
+
+            <!-- Add New Row -->
+
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
+{% endblock %}

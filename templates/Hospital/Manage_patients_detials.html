@@ -1,0 +1,313 @@
+{##}
+{##}
+{##}
+{#{% extends "Hospital/hospital_index.html" %}#}
+{#{% block body %}#}
+{##}
+{#<div class="container mt-5 mb-5">#}
+{#    <!-- Header -->#}
+{#    <div class="text-center mb-4">#}
+{#        <h2 style="color:#4a5568;">Organ Donation Records</h2>#}
+{#    </div>#}
+{##}
+{#    <!-- Records Table Card -->#}
+{#    <div class="card shadow rounded">#}
+{#        {% if data %}#}
+{#        <div class="table-responsive">#}
+{#            <table class="table table-hover mb-0 align-middle">#}
+{#                <thead style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color:white;">#}
+{#                    <tr>#}
+{#                        <th>Name</th>#}
+{#                        <th>Place</th>#}
+{#                        <th>Phone</th>#}
+{#                        <th>Email</th>#}
+{#                        <th>Age</th>#}
+{#                        <th>Gender</th>#}
+{#                        <th>Blood Group</th>#}
+{#                        <th>Organ Type</th>#}
+{#                        <th class="text-center">Action</th>#}
+{#                    </tr>#}
+{#                </thead>#}
+{#                <tbody>#}
+{#                    {% for i in data %}#}
+{#                    <tr>#}
+{#                        <td>{{ i.name }}</td>#}
+{#                        <td>{{ i.place }}</td>#}
+{#                        <td>{{ i.phone }}</td>#}
+{#                        <td>{{ i.email }}</td>#}
+{#                        <td>{{ i.age }}</td>#}
+{#                        <td>{{ i.gender }}</td>#}
+{#                        <td>#}
+{#                            <span class="badge bg-info text-dark">{{ i.blood_group }}</span>#}
+{#                        </td>#}
+{#                        <td>{{ i.organ_type }}</td>#}
+{#                        <td class="text-center">#}
+{#                            <a href="/myapp/edit_patient/{{ i.id }}/#about" class="btn btn-sm btn-primary">EDIT</a>#}
+{#                            <a href="/myapp/delete_patient/{{ i.id }}/#about" class="btn btn-sm btn-danger">DELETE</a>#}
+{#                        </td>#}
+{#                    </tr>#}
+{#                    {% endfor %}#}
+{##}
+{#                    <!-- Add New Row -->#}
+{#                    <tr>#}
+{#                        <td colspan="9" class="text-center py-3">#}
+{#                            <a href="/myapp/Add_patient#about" class="btn btn-success">Add New Record</a>#}
+{#                        </td>#}
+{#                    </tr>#}
+{#                </tbody>#}
+{#            </table>#}
+{#        </div>#}
+{#        {% else %}#}
+{#        <div class="text-center py-5">#}
+{#            <i class="bi bi-inbox fs-1 text-muted"></i>#}
+{#            <h4 class="mt-3 text-muted">No Records Found</h4>#}
+{#            <p class="text-muted">There are currently no organ donation records to display.</p>#}
+{#            <a href="/myapp/Add_patient" class="btn btn-success mt-3">Add New Record</a>#}
+{#        </div>#}
+{#        {% endif %}#}
+{#    </div>#}
+{#</div>#}
+{##}
+{#<style>#}
+{#    .table-hover tbody tr:hover {#}
+{#        background-color: #f7fafc;#}
+{#        transform: scale(1.01);#}
+{#        transition: all 0.3s ease;#}
+{#    }#}
+{#    .badge {#}
+{#        font-weight: 600;#}
+{#        padding: 5px 12px;#}
+{#        border-radius: 12px;#}
+{#    }#}
+{#</style>#}
+{##}
+{#{% endblock %}#}
+
+
+{% extends "Hospital/hospital_index.html" %}
+{% block body %}
+
+<style>
+    .record-card {
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        overflow: hidden;
+        border: none;
+    }
+
+    .record-card-header {
+        background: linear-gradient(135deg, #667eea 0%, #667eea 100%);
+        color: white;
+        padding: 20px 30px;
+    }
+
+    .record-card-header h4 {
+        margin: 0;
+        font-weight: 700;
+        font-size: 22px;
+    }
+
+    .table thead {
+        background: linear-gradient(135deg, #667eea 0%, #667eea 100%);
+        color: white;
+    }
+
+    .table thead th {
+        border: none;
+        padding: 16px;
+        font-weight: 600;
+        font-size: 14px;
+    }
+
+    .table tbody tr {
+        transition: all 0.3s ease;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .table tbody tr:hover {
+        background-color: #f7fafc;
+        transform: scale(1.01);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .table tbody td {
+        padding: 16px;
+        vertical-align: middle;
+        font-size: 14px;
+        color: #2d3748;
+    }
+
+    .avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #764ba2 0%, #764ba2 100%);
+        color: white;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        margin-right: 10px;
+        font-size: 16px;
+    }
+
+    .badge-custom {
+        padding: 6px 14px;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 12px;
+        background: linear-gradient(135deg, #bee3f8 0%, #90cdf4 100%);
+        color: #1a365d;
+    }
+
+    .action-btn {
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+
+    .edit-btn {
+        background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+        color: white;
+    }
+
+    .delete-btn {
+        background: linear-gradient(135deg, #f56565 0%, #c53030 100%);
+        color: white;
+    }
+
+    .action-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        color: white;
+    }
+
+    .add-btn {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 12px 30px;
+        border-radius: 25px;
+        font-weight: 600;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.3s ease;
+    }
+
+    .add-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+        color: white;
+    }
+
+    .empty-state {
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .empty-state-icon {
+        font-size: 80px;
+        color: #cbd5e0;
+        margin-bottom: 20px;
+    }
+
+    .empty-state h4 {
+        color: #2d3748;
+        font-weight: 600;
+    }
+
+    .empty-state p {
+        color: #718096;
+    }
+</style>
+
+<div class="container mt-5 mb-5">
+
+    <div class="record-card">
+        {% if data %}
+        <div class="record-card-header d-flex justify-content-between align-items-center">
+            <h4>
+                <i class="bi bi-heart-pulse-fill me-2"></i>
+                Organ Donation Records
+            </h4>
+            <a href="/myapp/Add_patient#about" class="add-btn">
+                <i class="bi bi-plus-circle me-1"></i> Add New
+            </a>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table mb-0">
+                <thead>
+                    <tr>
+                        <th>Donor</th>
+                        <th>Contact</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Blood Group</th>
+                        <th>Organ</th>
+                        <th class="text-center">Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for i in data %}
+                    <tr>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <span class="avatar">
+                                    {{ i.name|slice:":1"|upper }}
+                                </span>
+                                <div>
+                                    <strong>{{ i.name }}</strong><br>
+                                    <small class="text-muted">{{ i.place }}</small>
+                                </div>
+                            </div>
+                        </td>
+
+                        <td>
+                            {{ i.phone }}<br>
+                            <small class="text-muted">{{ i.email }}</small>
+                        </td>
+
+                        <td>{{ i.age }}</td>
+                        <td>{{ i.gender }}</td>
+
+                        <td>
+                            <span class="badge-custom">{{ i.blood_group }}</span>
+                        </td>
+
+                        <td>{{ i.organ_type }}</td>
+
+                        <td class="text-center">
+                            <a href="/myapp/edit_patient/{{ i.id }}/#about" class="action-btn edit-btn me-2">
+                                <i class="bi bi-pencil-fill"></i>
+                            </a>
+                            <a href="/myapp/delete_patient/{{ i.id }}/#about" class="action-btn delete-btn">
+                                <i class="bi bi-trash-fill"></i>
+                            </a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        {% else %}
+        <div class="empty-state">
+            <div class="empty-state-icon">
+                <i class="bi bi-inbox"></i>
+            </div>
+            <h4>No Records Found</h4>
+            <p>There are currently no organ donation records.</p>
+            <a href="/myapp/Add_patient#about" class="add-btn mt-3">
+                <i class="bi bi-plus-circle me-1"></i> Add First Record
+            </a>
+        </div>
+        {% endif %}
+    </div>
+
+</div>
+
+{% endblock %}

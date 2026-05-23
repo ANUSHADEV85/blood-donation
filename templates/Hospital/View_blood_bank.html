@@ -1,0 +1,178 @@
+{#{% extends "Hospital/hospital_index.html" %}#}
+{#{% block body %}#}
+{#<html lang="en">#}
+{#<head>#}
+{#    <meta charset="UTF-8">#}
+{#    <title>Title</title>#}
+{#</head>#}
+{#<body>#}
+{#<table border="2" class="table table-hover">#}
+{#    <tr>#}
+{#        <th>Name</th>#}
+{#        <th>Place</th>#}
+{#        <th>Phone</th>#}
+{#        <th>Email</th>#}
+{#        <th>location</th>#}
+{#        <th></th>#}
+{#    </tr>#}
+{#    {% for i in data %}#}
+{#    <tr>#}
+{#        <td>{{ i.name }}</td>#}
+{#        <td>{{ i.place }}</td>#}
+{#        <td>{{ i.phone }}</td>#}
+{#        <td>{{ i.email }}</td>#}
+{#<td>#}
+{#  <a href="https://www.google.com/maps?q={{ i.latitude }},{{ i.longititude }}" target="_blank">#}
+{#    Track#}
+{#  </a>#}
+{#</td>#}
+{##}
+{#        <td><a href="/myapp/edit_bloodbank/{{ i.id }}/#about">EDIT</a> | <a href="/myapp/deletebloodbank/{{ i.id }}/#about">Delete</a> </td>#}
+{#    </tr>#}
+{#    {% endfor %}#}
+{##}
+{#    <tr>#}
+{#        <td colspan="9" class="add-new">#}
+{#            <CENTER> <a href="/myapp/Blood#about" class="btn-add">Add New</a></CENTER>#}
+{#        </td>#}
+{#    </tr>#}
+{##}
+{##}
+{##}
+{#</table>#}
+{#</body>#}
+{#</html>#}
+{#{% endblock %}#}
+
+
+{% extends "Hospital/hospital_index.html" %}
+{% block body %}
+
+<div class="container mt-5 mb-5">
+    <div class="complaint-card">
+        {% if data %}
+        <div class="complaint-card-header">
+            <h4>
+                <i class="bi bi-droplet-half me-2"></i>Blood Banks
+            </h4>
+        </div>
+        <div class="table-responsive">
+            <table class="table mb-0">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Place</th>
+                        <th>Phone</th>
+                        <th>Email</th>
+                        <th>Location</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for i in data %}
+                    <tr>
+                        <td>{{ i.name }}</td>
+                        <td>{{ i.place }}</td>
+                        <td>{{ i.phone }}</td>
+                        <td>{{ i.email }}</td>
+                        <td>
+                            <a href="https://www.google.com/maps?q={{ i.latitude }},{{ i.longititude }}" target="_blank" class="reply-btn" style="padding:6px 12px; font-size:13px;">
+                                Track
+                            </a>
+                        </td>
+                        <td>
+                            <a href="/myapp/edit_bloodbank/{{ i.id }}/#about" class="reply-btn" style="padding:6px 12px; font-size:13px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                                Edit
+                            </a>
+                            <a href="/myapp/deletebloodbank/{{ i.id }}/#about" class="reply-btn" style="padding:6px 12px; font-size:13px; background: linear-gradient(135deg, #f56565 0%, #c53030 100%); margin-left:5px;">
+                                Delete
+                            </a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <div class="empty-state">
+            <div class="empty-state-icon">
+                <i class="bi bi-inbox"></i>
+            </div>
+            <h4>No Blood Banks Found</h4>
+            <p>Please add new blood banks to manage them here.</p>
+        </div>
+        {% endif %}
+    </div>
+
+    <div class="mt-3 text-center">
+        <a href="/myapp/Blood#about" class="reply-btn" style="padding:10px 20px; font-size:14px;">
+            Add New Blood Bank
+        </a>
+    </div>
+</div>
+
+<style>
+    .complaint-card {
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        overflow: hidden;
+        border: none;
+    }
+    .complaint-card-header {
+        background: linear-gradient(135deg, #667eea 0%, #667eea 100%);
+        color: white;
+        padding: 20px 30px;
+        border: none;
+    }
+    .complaint-card-header h4 {
+        margin: 0;
+        font-weight: 700;
+        font-size: 22px;
+    }
+    .table thead {
+        background: linear-gradient(135deg, #667eea 0%, #667eea 100%);
+        color: white;
+    }
+    .table thead th {
+        border: none;
+        padding: 18px 20px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+    }
+    .table tbody tr {
+        transition: all 0.3s ease;
+        border-bottom: 1px solid #e2e8f0;
+    }
+    .table tbody tr:last-child {
+        border-bottom: none;
+    }
+    .table tbody tr:hover {
+        background-color: #f7fafc;
+        transform: scale(1.005);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .table tbody td {
+        padding: 20px;
+        vertical-align: middle;
+    }
+    .reply-btn {
+        background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+        color: white;
+        padding: 10px 24px;
+        border-radius: 25px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        box-shadow: 0 4px 12px rgba(72, 187, 120, 0.3);
+    }
+    .reply-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(72, 187, 120, 0.4);
+    }
+</style>
+
+{% endblock %}

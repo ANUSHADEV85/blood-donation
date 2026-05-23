@@ -1,0 +1,53 @@
+{% extends "Hospital/hospital_index.html" %}
+{% block body %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form>
+    <table border="2" class="table table-hover">
+
+         <td>Name:</td>
+            <td><input type="text" name="Name" required></td>
+        </tr>
+        <tr>
+         <td>Place:</td>
+            <td><input type="text" name="Place" required></td>
+        </tr>
+        <tr>
+            <td>Phone:</td>
+            <td><input type="text" name="Phone" required></td>
+          </tr>
+        <tr>
+            <td>Email:</td>
+            <td><input type="text" name="Email" required></td>
+        </tr>
+        <tr>
+            <td>Age:</td>
+            <td><input type="text" name="Age" required></td>
+        </tr>
+        <tr>
+            <td>Gender</td>
+            <td>
+                <label><input type="radio" name="Gender" value="Female">Female</label>
+                <label><input type="radio" name="Gender" value="Male">Male</label>
+            </td>
+        <tr>
+         <td>Blood group:</td>
+            <td><input type="text" name="Blood group" required></td>
+        </tr>
+        <tr>Organ type<td>
+            <td><input type="text" name="Organ type" required></td>
+        </tr>
+        <tr>
+            <td>
+        <input type="submit" value="Add">
+            </td>
+        </tr>
+    </table>
+</form>
+</body>
+</html>
+{% endblock %}

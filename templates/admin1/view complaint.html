@@ -1,0 +1,407 @@
+
+
+
+{% extends "admin1/admin_index.html" %}
+{% block body %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaints Dashboard</title>
+    <style>
+        .dashboard-header {
+{#            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);#}
+            color: white;
+            padding: 40px 0;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 24px rgba(102, 126, 234, 0.3);
+        }
+
+        .stats-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            height: 100%;
+        }
+
+        .stats-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+            border-color: #667eea;
+        }
+
+        .stats-card.total {
+            border-left: 4px solid #667eea;
+        }
+
+        .stats-card.replied {
+            border-left: 4px solid #48bb78;
+        }
+
+        .stats-card.pending {
+            border-left: 4px solid #f6ad55;
+        }
+
+{#     .stats-card .stat-icon {#}
+{#            font-size: 32px;#}
+{#            margin-bottom: 10px;#}
+{#            color: #667eea;#}
+{#        }#}
+
+{#        .stats-card.total .stat-icon {#}
+{#            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);#}
+{#            color: white;#}
+{#        }#}
+{##}
+{#        .stats-card.replied .stat-icon {#}
+{#            background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);#}
+{#            color: white;#}
+{#        }#}
+{##}
+{#        .stats-card.pending .stat-icon {#}
+{#            background: linear-gradient(135deg, #f6ad55 0%, #ed8936 100%);#}
+{#            color: white;#}
+{#        }#}
+
+        .stats-card .stat-value {
+            font-size: 36px;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .stats-card .stat-label {
+            font-size: 14px;
+            color: #718096;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .complaint-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+            overflow: hidden;
+            border: none;
+        }
+
+        .complaint-card-header {
+            background: linear-gradient(135deg, #667eea 0%, #667eea 100%);
+            color: white;
+            padding: 20px 30px;
+            border: none;
+        }
+
+        .complaint-card-header h4 {
+            margin: 0;
+            font-weight: 700;
+            font-size: 22px;
+        }
+
+        .table {
+            margin-bottom: 0;
+        }
+
+        .table thead {
+            background: linear-gradient(135deg, #667eea 0%, #667eea 100%);
+            color: white;
+        }
+
+        .table thead th {
+            border: none;
+            padding: 18px 20px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .table tbody tr {
+            transition: all 0.3s ease;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .table tbody tr:last-child {
+            border-bottom: none;
+        }
+
+        .table tbody tr:hover {
+            background-color: #f7fafc;
+            transform: scale(1.005);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .table tbody td {
+            padding: 20px;
+            vertical-align: middle;
+        }
+
+        .user-avatar {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #667eea 100%);
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            margin-right: 12px;
+            font-size: 18px;
+            box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+        }
+
+        .user-name {
+            font-weight: 600;
+            color: #2d3748;
+            font-size: 15px;
+        }
+
+        .complaint-text {
+            color: #4a5568;
+            max-width: 450px;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .date-badge {
+            background: linear-gradient(135deg, #edf2f7 0%, #e2e8f0 100%);
+            color: #4a5568;
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .reply-btn {
+            background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+            color: white;
+            padding: 10px 24px;
+            border-radius: 25px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(72, 187, 120, 0.3);
+        }
+
+        .reply-btn:hover {
+            background: linear-gradient(135deg, #38a169 0%, #2f855a 100%);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(72, 187, 120, 0.4);
+        }
+
+        .replied-badge {
+            background: linear-gradient(135deg, #e6fffa 0%, #b2f5ea 100%);
+            color: #234e52;
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .empty-state-icon {
+            font-size: 80px;
+            color: #cbd5e0;
+            margin-bottom: 20px;
+        }
+
+        .empty-state h4 {
+            color: #2d3748;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .empty-state p {
+            color: #718096;
+            font-size: 16px;
+        }
+
+        .filter-tabs {
+            background: white;
+            border-radius: 12px;
+            padding: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            display: inline-flex;
+            gap: 10px;
+        }
+
+        .filter-tab {
+            padding: 10px 20px;
+            border-radius: 8px;
+            border: none;
+            background: transparent;
+            color: #718096;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .filter-tab.active {
+            background: linear-gradient(135deg, #667eea 0%, #667eea 100%);
+            color: white;
+        }
+
+        .info-card {
+            background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+            border-radius: 12px;
+            padding: 20px;
+            border-left: 4px solid #667eea;
+        }
+
+        @media (max-width: 768px) {
+            .dashboard-header {
+                padding: 30px 15px;
+            }
+
+            .stats-card {
+                margin-bottom: 15px;
+            }
+
+            .table thead th,
+            .table tbody td {
+                padding: 12px 10px;
+                font-size: 13px;
+            }
+
+            .user-avatar {
+                width: 35px;
+                height: 35px;
+                font-size: 14px;
+            }
+
+            .complaint-text {
+                max-width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container mt-5 mb-5">
+
+{#    <!-- Header Section -->#}
+{#    <div class="dashboard-header text-center">#}
+{#        <h1 class="mb-2">#}
+{#            <i class="bi bi-exclamation-triangle-fill me-3"></i>Complaints Management#}
+{#        </h1>#}
+{#        <p class="mb-0 opacity-75">Monitor and respond to user complaints efficiently</p>#}
+{#    </div>#}
+
+    <!-- Statistics Cards -->
+
+
+    <!-- Complaints Table -->
+    <div class="row">
+        <div class="col-12">
+            <div class="complaint-card">
+                {% if data %}
+                <div class="complaint-card-header">
+                    <h4>
+                        <i class="bi bi-list-ul me-2"></i>Recent Complaints
+                    </h4>
+                </div>
+                <div class="table-responsive">
+                    <table class="table mb-0">
+                        <thead>
+                            <tr>
+                                <th>
+                                    <i class="bi bi-person-fill me-2"></i>User
+                                </th>
+                                <th>
+                                    <i class="bi bi-chat-left-text-fill me-2"></i>Complaint
+                                </th>
+                                <th>
+                                    <i class="bi bi-calendar-event me-2"></i>Date
+                                </th>
+                                <th class="text-center">
+                                    <i class="bi bi-reply-fill me-2"></i>Status
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for i in data %}
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <span class="user-avatar">
+                                            {{ i.USER.name|slice:":1"|upper }}
+                                        </span>
+                                        <span class="user-name">{{ i.USER.name }}</span>
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <div class="complaint-text">
+                                        {{ i.complaint }}
+                                    </div>
+                                </td>
+
+                                <td>
+                                    <span class="date-badge">
+                                        <i class="bi bi-clock"></i>
+                                        {{ i.date|date:"M d, Y" }}
+                                    </span>
+                                </td>
+
+                                <td class="text-center">
+                                    {% if i.reply == "pending" %}
+                                        <a href="/myapp/send_reply/{{ i.id }}#ab" class="reply-btn">
+                                            <i class="bi bi-send-fill"></i>
+                                            Reply Now
+                                        </a>
+                                    {% else %}
+                                        <span class="replied-badge">
+                                            <i class="bi bi-check-circle-fill"></i>
+                                            Replied
+                                        </span>
+                                        <div class="mt-2" style="font-size: 12px; color: #718096;">
+                                            {{ i.reply }}
+                                        </div>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                {% else %}
+                <div class="empty-state">
+                    <div class="empty-state-icon">
+                        <i class="bi bi-inbox"></i>
+                    </div>
+                    <h4>No Complaints Found</h4>
+                    <p>Great news! There are no complaints at the moment.</p>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+
+</div>
+</body>
+</html>
+
+{% endblock %}

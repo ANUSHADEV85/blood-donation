@@ -1,0 +1,26 @@
+{% extends "Hospital/hospital_index.html" %}
+{% block body %}
+<div class="container d-flex justify-content-center align-items-center min-vh-100">
+    <div class="card p-4 shadow" style="min-width: 400px;">
+        <h4 class="text-center mb-4">Patient Request Form</h4>
+        <form method="post" action="">
+            {% csrf_token %}
+            <div class="mb-3">
+                <label for="patient" class="form-label">Select Patient:</label>
+                <select required name="patient" id="patient" class="form-select">
+                    {% for i in data %}
+                    <option value="{{ i.id }}">{{ i.name }} - {{ i.blood_group }} - {{ i.organ_type }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="mb-3">
+                <label for="request" class="form-label">Enter your request:</label>
+                <textarea id="request" name="request" rows="6" class="form-control" placeholder="Write your request here..."></textarea>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-primary">Send</button>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

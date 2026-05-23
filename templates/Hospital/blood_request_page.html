@@ -1,0 +1,157 @@
+{#{% extends "Hospital/hospital_index.html" %}#}
+{#{% block body %}#}
+{#<div class="container d-flex justify-content-center align-items-center min-vh-100">#}
+{#    <div class="card p-4 shadow" style="min-width: 400px;">#}
+{#        <h4 class="text-center mb-4">Blood Request Form</h4>#}
+{#        <form method="post" action="/myapp/blood_request_view/">#}
+{#            {% csrf_token %}#}
+{#            <div class="mb-3">#}
+{#                <label for="blood_group" class="form-label">Select Blood Group:</label>#}
+{#                <select name="blood_group" id="blood_group" class="form-select" required>#}
+{#                    <option value="">-- Select Blood Group --</option>#}
+{#                    <option value="A+">A+</option>#}
+{#                    <option value="A-">A-</option>#}
+{#                    <option value="B+">B+</option>#}
+{#                    <option value="B-">B-</option>#}
+{#                    <option value="O+">O+</option>#}
+{#                    <option value="O-">O-</option>#}
+{#                    <option value="AB+">AB+</option>#}
+{#                    <option value="AB-">AB-</option>#}
+{#                </select>#}
+{#            </div>#}
+{##}
+{#            <div class="mb-3">#}
+{#                <label for="details" class="form-label">Details:</label>#}
+{#                <textarea name="details" id="details" rows="5" class="form-control" placeholder="Enter request details here..." required></textarea>#}
+{#            </div>#}
+{#            <div class="mb-3">#}
+{#                <label for="details" class="form-label">Blood unit:</label>#}
+{#                <textarea name="blood_unit" id="details" rows="5" class="form-control" placeholder="Enter request details here..." required></textarea>#}
+{#            </div>#}
+{##}
+{#            <div class="text-center">#}
+{#                <button type="submit" class="btn btn-danger">Request Blood</button>#}
+{#            </div>#}
+{#        </form>#}
+{#    </div>#}
+{#</div>#}
+{#{% endblock %}#}
+
+
+{% extends "Hospital/hospital_index.html" %}
+{% block body %}
+
+<style>
+    /* ---------- PAGE CONTAINER ---------- */
+    .form-container {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+{#        background: #f7fafc;#}
+        padding: 20px;
+    }
+
+    /* ---------- CARD ---------- */
+    .form-card {
+        background: white;
+        border-radius: 15px;
+        padding: 30px 35px;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        width: 100%;
+        max-width: 1300px;
+    }
+
+    /* ---------- HEADER ---------- */
+    .form-card h4 {
+        text-align: center;
+        margin-bottom: 25px;
+        font-weight: 700;
+        color: #1e3a8a;
+    }
+
+    /* ---------- FORM ELEMENTS ---------- */
+    .form-label {
+        font-weight: 600;
+        color: #2d3748;
+    }
+
+    .form-control,
+    .form-select,
+    textarea {
+        border-radius: 10px;
+        padding: 12px;
+        border: 1px solid #cbd5e0;
+    }
+
+    .form-control:focus,
+    .form-select:focus,
+    textarea:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+    }
+
+    textarea {
+        resize: none;
+    }
+
+    /* ---------- BUTTON ---------- */
+    .submit-btn {
+        width: 100%;
+        background: linear-gradient(135deg, #1e8bb7 0%, #1e8bb7 100%);
+        color: white;
+        padding: 12px;
+        border: none;
+        font-weight: 600;
+        font-size: 16px;
+        border-radius: 25px;
+        transition: 0.3s;
+        cursor: pointer;
+    }
+
+    .submit-btn:hover {
+        background: linear-gradient(135deg, #1e8bb7 0%, #1e8bb7 100%);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(197, 48, 48, 0.4);
+    }
+</style>
+
+<div class="form-container">
+    <div class="form-card">
+        <h4><i class="bi bi-droplet-fill me-2"></i>Blood Request Form</h4>
+        <form method="post" action="/myapp/blood_request_view/">
+            {% csrf_token %}
+
+            <div class="mb-3">
+                <label for="blood_group" class="form-label">Select Blood Group:</label>
+                <select name="blood_group" id="blood_group" class="form-select" required>
+                    <option value="">-- Select Blood Group --</option>
+                    <option value="A+">A+</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B-">B-</option>
+                    <option value="O+">O+</option>
+                    <option value="O-">O-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="AB-">AB-</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="details" class="form-label">Details:</label>
+                <textarea name="details" id="details" rows="4" class="form-control" placeholder="Enter request details here..." required></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label for="blood_unit" class="form-label">Blood Unit:</label>
+                <input type="number" name="blood_unit" id="blood_unit" class="form-control" placeholder="Enter number of units required" required>
+            </div>
+
+            <div class="text-center">
+                <button type="submit" class="submit-btn">Request Blood</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+{% endblock %}

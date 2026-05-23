@@ -1,0 +1,390 @@
+{#{% extends "blood bank/blood_bank_home.html" %}#}
+{#{% block body %}#}
+{#<div class="container my-5">#}
+{#    <div class="card shadow">#}
+{#        <div class="card-header text-center bg-primary text-white">#}
+{#            <h4>Blood Requests</h4>#}
+{#        </div>#}
+{#        <div class="card-body">#}
+{#            <div class="table-responsive">#}
+{#                <table class="table table-striped table-bordered">#}
+{#                    <thead class="table-primary">#}
+{#                        <tr>#}
+{#                            <th>Username</th>#}
+{#                            <th>Blood Group</th>#}
+{#                            <th>Details</th>#}
+{#                            <th>Date</th>#}
+{#                            <th>Status</th>#}
+{#                            <th></th>#}
+{#                        </tr>#}
+{#                    </thead>#}
+{#                    <tbody>#}
+{#                        {% for i in data %}#}
+{#                        <tr>#}
+{#                            <td>{{ i.LOGIN.username }}</td>#}
+{#                            <td>{{ i.blood_group }} </td>#}
+{#                            <td>{{ i.details }}</td>#}
+{#                            <td>{{ i.date }}</td>#}
+{#                            <td>#}
+{#                                {% if i.status == "Pending" %}#}
+{#                                    <span class="badge bg-warning text-dark">Pending</span>#}
+{#                                {% elif i.status == "Accepted" %}#}
+{#                                    <span class="badge bg-success">Accepted</span>#}
+{#                                {% elif i.status == "Rejected" %}#}
+{#                                    <span class="badge bg-danger">Rejected</span>#}
+{#                                {% else %}#}
+{#                                    {{ i.status }}#}
+{#                                {% endif %}#}
+{#                            </td>#}
+{#                        {% if i.status == 'pending' %}#}
+{#                        <td><a href="/myapp/AcceptBloodRequest/{{ i.id }}/">Accept</a>#}
+{#                        <a href="/myapp/RejectBloodRequest/{{ i.id }}/">Rejects</a></td>#}
+{#                            {% else %}#}
+{#                            <td></td>#}
+{#                        {% endif %}#}
+{#                        </tr>#}
+{#                        {% empty %}#}
+{#                        <tr>#}
+{#                            <td colspan="5" class="text-center text-muted">No blood requests found.</td>#}
+{#                        </tr>#}
+{#                        {% endfor %}#}
+{#                    </tbody>#}
+{#                </table>#}
+{#            </div>#}
+{#        </div>#}
+{#    </div>#}
+{#</div>#}
+{#{% endblock %}#}
+{##}
+
+{% extends "blood bank/blood_bank_home.html" %}
+{% block body %}
+
+<style>
+    /* ---------- HEADER ---------- */
+    .request-header {
+        background: linear-gradient(135deg, #1E8BB7 0%, #1E8BB7 100%);
+        color: white;
+        padding: 35px 0;
+        border-radius: 15px;
+        margin-bottom: 30px;
+        box-shadow: 0 8px 24px rgba(232, 240, 217, 0.35);
+        text-align: center;
+    }
+
+    /* ---------- STATS CARD ---------- */
+    .stats-card {
+        background: white;
+        border-radius: 12px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        transition: all 0.3s ease;
+        border: 2px solid transparent;
+    }
+
+    .stats-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+        border-color: #e53e3e;
+    }
+
+    .stats-card .stat-icon {
+        font-size: 32px;
+        margin-bottom: 10px;
+        color: #e53e3e;
+    }
+
+    .stats-card .stat-value {
+        font-size: 28px;
+        font-weight: 700;
+        color: #2d3748;
+    }
+
+    .stats-card .stat-label {
+        font-size: 14px;
+        color: #718096;
+        text-transform: uppercase;
+    }
+
+    /* ---------- TABLE CARD ---------- */
+    .request-card {
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        overflow: hidden;
+    }
+
+    .table thead {
+        background: linear-gradient(135deg, #1E8BB7 0%, #1E8BB7 100%);
+        color: white;
+    }
+
+    .table thead th {
+        border: none;
+        padding: 18px;
+        font-weight: 600;
+    }
+
+    .table tbody tr {
+        transition: all 0.3s ease;
+    }
+
+    .table tbody tr:hover {
+        background-color: #fff5f5;
+        transform: scale(1.01);
+    }
+
+    .table tbody td {
+        padding: 18px;
+        vertical-align: middle;
+    }
+
+    /* ---------- USER AVATAR ---------- */
+    .user-avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+        color: white;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        margin-right: 10px;
+    }
+
+    /* ---------- STATUS BADGES ---------- */
+    .badge-pending {
+        background-color: #f6ad55;
+        color: #1a202c;
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-weight: 600;
+    }
+
+    .badge-accepted {
+        background-color: #38a169;
+        color: white;
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-weight: 600;
+    }
+
+    .badge-rejected {
+        background-color: #e53e3e;
+        color: white;
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-weight: 600;
+    }
+
+    /* ---------- ACTION BUTTONS ---------- */
+    .action-btn {
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-weight: 600;
+        text-decoration: none;
+        margin: 2px;
+        display: inline-block;
+        transition: 0.3s;
+    }
+
+    .btn-accept {
+        background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+        color: white;
+    }
+
+    .btn-reject {
+        background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+        color: white;
+    }
+
+    .btn-accept:hover,
+    .btn-reject:hover {
+        opacity: 0.9;
+        color: white;
+    }
+
+    /* ---------- EMPTY STATE ---------- */
+    .empty-state {
+        text-align: center;
+        padding: 60px;
+    }
+
+    .empty-state i {
+        font-size: 80px;
+        color: #cbd5e0;
+    }
+</style>
+
+<div class="container mt-5 mb-5">
+
+    <!-- HEADER -->
+    <div class="request-header">
+        <h2>
+           Blood Requests
+        </h2>
+        <p class="opacity-75">Manage and respond to blood requests</p>
+    </div>
+
+    <!-- STATS -->
+{#    <div class="row mb-4">#}
+{#        <div class="col-md-4 mx-auto">#}
+{#            <div class="stats-card">#}
+{#                <div class="stat-icon">#}
+{#                    <i class="bi bi-inbox-fill"></i>#}
+{#                </div>#}
+{#                <div class="stat-value">{{ data|length }}</div>#}
+{#                <div class="stat-label">Total Requests</div>#}
+{#            </div>#}
+{#        </div>#}
+{#    </div>#}
+
+    <!-- TABLE -->
+    <div class="request-card">
+        {% if data %}
+        <div class="table-responsive">
+            <table class="table table-hover mb-0">
+                <thead>
+                    <tr>
+                        <th>User</th>
+                        <th>Blood Group</th>
+                        <th>Details</th>
+                        <th>unit</th>
+                        <th>Date</th>
+                        <th>action</th>
+                        <th class="text-center">Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for i in data %}
+                    <tr>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <span>
+                                    {{ i.LOGIN.username|slice:":1"|upper }}
+                                </span>
+                                <span class="fw-semibold">{{ i.LOGIN.username }}</span>
+                            </div>
+                        </td>
+
+                        <td>
+                            <span>
+                                {{ i.blood_group }}
+                            </span>
+                        </td>
+
+                        <td class="text-muted">
+                            {{ i.details }}</td>
+
+                        <td>
+                            {{ i.blood_unit }}
+                        </td>
+                        <td>
+                            {{ i.date }}
+                        </td>
+
+
+
+                        <td class="text-center">
+                            {% if i.status == "pending" %}
+                                <a href="/myapp/AcceptBloodRequest/{{ i.id }}/#about"
+                                   class="action-btn btn-accept">
+                                    Accept
+                                </a>
+                                <a href="/myapp/RejectBloodRequest/{{ i.id }}/#about"
+                                   class="action-btn btn-reject">
+                                    Reject
+                                </a>
+                            {% else %}
+                              {{ i.status }}
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <div class="empty-state">
+            <i class="bi bi-inbox"></i>
+            <h4>No Blood Requests</h4>
+            <p class="text-muted">No blood requests available right now.</p>
+        </div>
+        {% endif %}
+    </div>
+
+</div>
+
+{% endblock %}
+
+{##}
+
+{##}
+{#{% extends "blood bank/blood_bank_home.html" %}#}
+{#{% block body %}#}
+{##}
+{#<div class="container mt-5 mb-5">#}
+{##}
+{#    <!-- HEADER -->#}
+{#    <div class="request-header mb-4 text-center">#}
+{#        <h2>Blood Requests</h2>#}
+{#        <p class="opacity-75">View and manage blood requests from users</p>#}
+{#    </div>#}
+{##}
+{#    <!-- BLOOD REQUEST TABLE -->#}
+{#    <div class="request-card">#}
+{#        {% if data %}#}
+{#        <div class="table-responsive">#}
+{#            <table class="table table-hover mb-0">#}
+{#                <thead class="table-light">#}
+{#                    <tr>#}
+{#                        <th>User</th>#}
+{#                        <th>Blood Group</th>#}
+{#                        <th>Details</th>#}
+{#                        <th>Unit</th>#}
+{#                        <th>Available</th>#}
+{#                        <th>Date</th>#}
+{#                        <th>Action</th>#}
+{#                    </tr>#}
+{#                </thead>#}
+{#                <tbody>#}
+{#                    {% for i in data %}#}
+{#                    <tr>#}
+{#                        <td>{{ i.LOGIN.username }}</td>#}
+{#                        <td>{{ i.blood_group }}</td>#}
+{#                        <td class="text-muted">{{ i.details }}</td>#}
+{#                        <td>{{ i.blood_unit }}</td>#}
+{#                        <td>{{ i.available_count }}</td>#}
+{#                        <td>{{ i.date }}</td>#}
+{#                        <td class="text-center">#}
+{#                            {% if is_hospital and i.status == "pending" %}#}
+{#                                 <a href="/myapp/AcceptBloodRequest/{{ i.id }}/#about" class="action-btn btn-accept">#}
+{#                                    Accept#}
+{#                                </a>#}
+{#                                <a href="/myapp/RejectBloodRequest/{{ i.id }}/#about" class="action-btn btn-reject">#}
+{#                                    Reject#}
+{#                                </a>#}
+{#                            {% else %}#}
+{#                                <span class="badge bg-secondary">{{ i.status|capfirst }}</span>#}
+{#                            {% endif %}#}
+{#                        </td>#}
+{#                    </tr>#}
+{#                    {% endfor %}#}
+{#                </tbody>#}
+{#            </table>#}
+{#        </div>#}
+{#        {% else %}#}
+{#        <div class="text-center mt-4">#}
+{#            <i class="bi bi-inbox fs-1 text-muted"></i>#}
+{#            <h4 class="mt-2">No Blood Requests</h4>#}
+{#            <p class="text-muted">There are currently no blood requests from users.</p>#}
+{#        </div>#}
+{#        {% endif %}#}
+{#    </div>#}
+{##}
+{#</div>#}
+{##}
+{#{% endblock %}#}
+{##}

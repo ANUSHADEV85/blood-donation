@@ -1,0 +1,118 @@
+{#{% extends "Hospital/hospital_index.html" %}#}
+{#{% block body %}#}
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{#    <meta charset="UTF-8">#}
+{#    <title>Organ Management</title>#}
+{#    <style>#}
+{#        /* Place CSS here */#}
+{#    </style>#}
+{#</head>#}
+{#<body>#}
+{##}
+{#<div class="table-container">#}
+{#    <h2>Organ Similar  Records</h2>#}
+{#    <table border="2" class="table table-hover">#}
+{#        <thead>#}
+{#            <tr>#}
+{#                <th>Name</th>#}
+{#                <th>Hospital</th>#}
+{#                <th>Phone</th>#}
+{#                <th>Email</th>#}
+{#                <th>Age</th>#}
+{#                <th>Blood</th>#}
+{#                <th>Organ Type</th>#}
+{#                <th>Action</th>#}
+{#            </tr>#}
+{#        </thead>#}
+{#        <tbody>#}
+{#        {% for i in data %}#}
+{#            <!-- Example row 1 -->#}
+{#            <tr>#}
+{#                <td>{{ i.name }}</td>#}
+{#                <td>#}
+{#                    {{ i.HOSPITAL.name }}<br>#}
+{#                    {{ i.HOSPITAL.place }}</td>#}
+{#                <td>{{ i.phone}}</td>#}
+{#                <td>{{ i.email }}</td>#}
+{#                <td>{{ i.age }}</td>#}
+{#                <td>{{ i.blood_group }}</td>#}
+{#                <td>{{ i.organ_type }}</td>#}
+{#                <td><a href="/myapp/sent_request/{{ i.id }}/">Sent Request</a></td>#}
+{##}
+{#            </tr>#}
+{#            {% endfor %}#}
+{##}
+{#            <!-- Add New Row -->#}
+{##}
+{#        </tbody>#}
+{#    </table>#}
+{#</div>#}
+{##}
+{#</body>#}
+{#</html>#}
+{#{% endblock %}#}
+
+
+
+{% extends "Hospital/hospital_index.html" %}
+{% block body %}
+
+<div class="container my-5">
+    <div class="card shadow">
+        <div class="card-header bg-primary text-white text-center">
+            <h4>Organ Similar Records</h4>
+        </div>
+        <div class="card-body">
+            {% if data %}
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>Name</th>
+                            <th>Hospital</th>
+                            <th>Phone</th>
+                            <th>Email</th>
+                            <th>Age</th>
+                            <th>Blood Group</th>
+                            <th>Organ Type</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for i in data %}
+                        <tr>
+                            <td>{{ i.name }}</td>
+                            <td>
+                                <strong>{{ i.HOSPITAL.name }}</strong><br>
+                                <small class="text-muted">{{ i.HOSPITAL.place }}</small>
+                            </td>
+                            <td>{{ i.phone }}</td>
+                            <td>{{ i.email }}</td>
+                            <td>{{ i.age }}</td>
+                            <td>
+                                <span class="badge bg-info text-dark">{{ i.blood_group }}</span>
+                            </td>
+                            <td>{{ i.organ_type }}</td>
+                            <td>
+                                <a href="/myapp/sent_request/{{ i.id }}/" class="btn btn-sm btn-success">
+                                    Send Request
+                                </a>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% else %}
+            <div class="text-center py-5">
+                <h5 class="text-muted">No organ records found.</h5>
+                <i class="bi bi-inbox fs-1 text-muted"></i>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+{% endblock %}
